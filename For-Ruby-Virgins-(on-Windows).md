@@ -7,6 +7,8 @@ At a minimum you will also need to java installed ( _preferably `jdk1.8.0` early
 ### Install rake and minitest
 `gem install rake`
 
+`gem install rspec`
+
 `gem install minitest`
 
 ### Set the PROCESSING_ROOT
