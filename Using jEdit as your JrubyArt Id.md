@@ -1,4 +1,4 @@
-Get the macros and commando files [here](https://github.com/monkstone/jedit4processing), you will need to edit GEM_HOME and GEM_PATH the beanshell macro to match your system, optionally you can also set JRUBY_OPTS here. 
+~~Get the macros and commando files [here](https://github.com/monkstone/jedit4processing), you will need to edit GEM_HOME and GEM_PATH the beanshell macro to match your system, optionally you can also set JRUBY_OPTS here.~~ 
 
 ```java
 /**
