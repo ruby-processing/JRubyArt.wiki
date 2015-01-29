@@ -1,4 +1,6 @@
-The main purpose of the built in libraries function is to provide a more rubified version of the processing PVector class, that apart from not having a very ruby like interface, appears to be trying to do too much. PVector is designed to be used for both 2D and 3D vector work. Also included is a DEGLUT sin/cos lookup table, an ArcBall functionality:-
+### Vector classes
+
+The main purpose of the built Vec2D and Vec3D classes is to provide a more rubified version of the processing PVector class. The PVector class tries to do too much and is used for both 2D and 3D vector work, further it has confusing assortment of static (class) and object methods. 
 
 Valid Operations with Vec2D and Vec3D:-
 ```ruby
@@ -71,3 +73,6 @@ Initially designed as a convenience function, but it may also be more efficient 
       n1.to_normal(renderer)
       (p1 * s).to_vertex_uv(renderer, u1, v0) 
 ```
+### Other
+
+Also included is a DEGLUT sin/cos lookup table, an ArcBall functionality
