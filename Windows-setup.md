@@ -1,0 +1,1 @@
+Some kind windows expert will edit this, otherwise I am recommending using [netbeans](https://github.com/ruby-processing/JRubyArt/wiki/Netbeans-as-a-jruby_art-ide) on windows as I'm pretty sure that will work. Also it is the easiest way to add extra libraries etc.
