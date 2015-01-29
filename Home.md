@@ -5,8 +5,11 @@ Welcome to the JRubyArt wiki!
 <img src = "https://lh5.googleusercontent.com/ebxhXlKw5l1o18gjR5PW-006kQ341hAK-u8YXwjJiko=w213-h212-p-no" />
 </td></tr></table>
 
-* [Using-jEdit-as-your-JrubyArt-Ide][]
+* [Using-jEdit-as-your-JRubyArt-Ide][]
+* [Using-netbeans-as-your-JRubyArt-Ide][]
+
 * [[For-Ruby-Virgins-(on-Windows)]]
 * [[Setting-up-on-linux]]
 
-[Using-jEdit-as-your-JrubyArt-Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-jEdit-as-your-JrubyArt-Id
+[Using-jEdit-as-your-JRubyArt-Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-jEdit-as-your-JrubyArt-Id
+[Using-netbeans-as-your-JRubyArt-Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Netbeans-as-a-jruby_art-ide
