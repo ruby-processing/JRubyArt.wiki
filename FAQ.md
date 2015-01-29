@@ -1,6 +1,6 @@
 **How can the processing jars be included in the jruby_art gem**
 
-We can do this because by only including the "core" jars, and moving out the samples, processing-3.0 is becoming more modular and video and sound libraries are now loaded separately, so we are moving in the same direction.
+We can do this because by only including the "core" jars, and moving out the samples. Vanilla processing-3.0 is becoming more modular and video and sound libraries are now loaded separately, so we are moving in the same direction.
 
 **The jruby-complete jar is not included in the ruby-processing gem**
 
