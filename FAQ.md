@@ -2,7 +2,7 @@
 
 We can do this because by only including the "core" jars, and moving out the samples. Vanilla processing-3.0 is becoming more modular and video and sound libraries are now loaded separately, so we are moving in the same direction.
 
-**The jruby-complete jar is not included in the ruby-processing gem**
+**The jruby-complete jar is not included in the jruby_art gem**
 
 The tool for downloading and installing jruby-complete works well, but it is not even needed for many sketches, or at all if using the netbeans ide (with ruby-plugin), the size of jruby-complete would make the gem too big.
 
