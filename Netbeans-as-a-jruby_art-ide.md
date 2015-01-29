@@ -1,4 +1,4 @@
-Possibly the perfect solution for windows users:-
+Possibly the perfect solution for windows users, no need for a separate ruby/jruby:-
 
 1. Install [netbeans][]
 
