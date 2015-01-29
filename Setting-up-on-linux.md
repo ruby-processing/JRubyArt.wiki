@@ -10,6 +10,6 @@ As above except `pacman -S jruby` to do system install of latest jruby (you will
 
 ### All
 
-gem install jruby_art
+gem install jruby_art --pre
 
 k9 setup install
