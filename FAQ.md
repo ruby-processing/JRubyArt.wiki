@@ -4,7 +4,7 @@ We can do this because by only including the "core" jars, and moving out the sam
 
 **The jruby-complete jar is not included in the ruby-processing gem**
 
-The tool for downloading and installing jruby-complete works well, but it is not even needed for many sketches, or at all if using the netbeans ide (with ruby-plugin)
+The tool for downloading and installing jruby-complete works well, but it is not even needed for many sketches, or at all if using the netbeans ide (with ruby-plugin), the size of jruby-complete would make the gem too big.
 
 **Why do I keep getting these warning messages when I run ruby-processing?**
 
