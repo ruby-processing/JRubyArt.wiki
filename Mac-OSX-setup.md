@@ -1,4 +1,4 @@
-You will need at least jdk 7 (jre would do if not building from source)
+You will need at least jdk 7 (jre would do if not building from source).
 For some reason Mac user are big fans of RVM, use that to install jruby.
 
 1. gem install jruby_art --pre
