@@ -23,7 +23,7 @@ To compile extensions `jruby -S rake compile` _requires rake-compiler gem_
 
 To build gem `jruby -S rake package`
 
-To install `gem install pkg/jruby_art-XX.gem`
+To install `gem install --local pkg/jruby_art-XX.gem`
 
 
 [processing-2.2.1]:https://processing.org/download/
