@@ -1,4 +1,5 @@
-Chances are you've got homebrew installed, if not it can come in handy, use homebrew to install wget.  For some reason Mac user are big fans of RVM, use that to install jruby.
+You will need at least jdk 7 (jre would do if not building from source)
+For some reason Mac user are big fans of RVM, use that to install jruby.
 
 1. gem install jruby_art --pre
 
