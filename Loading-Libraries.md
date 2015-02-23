@@ -49,7 +49,7 @@ end
 
 TestCapture.new(title: 'Test Capture')
 ```
-Custom ruby library 'grammar.rb'
+A custom ruby library 'library/grammar.rb' example
 ```ruby
 ########################################################
 # Chequer implemented using a grammar library
