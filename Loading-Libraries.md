@@ -1,4 +1,4 @@
-Like ruby-processing, there is a load_library utility, that can be used to load processing libraries or pure ruby libraries (or a mixture thereof when java libraries are called by the ruby library). Libraries need to have unique names and are called in this order:-
+Like ruby-processing, there is a `load_library` utility, that can be used to load processing libraries or pure ruby libraries (or a mixture thereof when java libraries are called by the ruby library). Libraries need to have unique names and are called in this order:-
 
 1. local ruby library `library/grammar.rb` called using `load_library :grammar`
 
