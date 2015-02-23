@@ -4,4 +4,4 @@ Like ruby-processing, there is a load_library utility, that can be used to load 
 
 2. local java library `library/video/{jars}` one or more jars including those in `lib` sub-folder
 
-3. installed java library `{libraries}/library/video/{jars}` one or more jars including those in `lib` sub-folder. In this case `libraries` defaults to `~/.jruby_art/libraries` but could be set in  `~/.jruby_art/config.yml to point to where vanilla processing libraries are stored.
+3. installed java library `{libraries}/library/video/{jars}` one or more jars including those in `lib` sub-folder. In this case `libraries` defaults to `~/.jruby_art/libraries` but could be configured in  `~/.jruby_art/config.yml to point to wherever vanilla processing libraries are stored.
