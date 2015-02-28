@@ -5,6 +5,14 @@ Like ruby-processing, there is a `load_library` utility, that can be used to loa
 2. local java library `library/video/{jars}` one or more jars including those in `lib` sub-folder called using `load_library :video`
 
 3. installed java library `{libraries}/library/video/{jars}` one or more jars including those in `lib` sub-folder. In this case `libraries` defaults to `~/.jruby_art/libraries` but could be configured in  `~/.jruby_art/config.yml to point to wherever vanilla processing libraries are stored.
+```ruby
+# YAML configuration file for ruby-processing
+# K9_HOME: "/home/ruby193 ... /ruby-processing" #windows users may need to set this
+---
+PROCESSING_ROOT: /usr/share/processing
+LIBRARIES_PATH: /home/tux/sketchbook/libraries/
+```
+PROCESSING_ROOT is only required in development
 
 ### Usage
 Using processing-3.0 video library
