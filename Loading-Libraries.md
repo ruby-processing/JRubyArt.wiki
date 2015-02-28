@@ -12,7 +12,7 @@ Like ruby-processing, there is a `load_library` utility, that can be used to loa
 PROCESSING_ROOT: /usr/share/processing
 LIBRARIES_PATH: /home/tux/sketchbook/libraries/
 ```
-PROCESSING_ROOT is only required in development
+NB: PROCESSING_ROOT is only required for development
 
 ### Usage
 Using processing-3.0 video library
