@@ -9,7 +9,10 @@ Assuming you've got a half decent graphics card (NVIDIA, radeon) you should prob
 As above except `pacman -S jruby` to do system install of latest jruby (you will probably already have regular ruby, and openjdk installed). 
 
 ### All
-
+```bash
 gem install jruby_art --pre
-
 k9 setup install
+```
+
+### Development version 
+see MacOSX
