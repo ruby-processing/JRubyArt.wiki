@@ -12,7 +12,7 @@ For some reason Mac user are big fans of RVM, use that to install jruby (you can
 Otherwise why give [netbeans](https://netbeans.org/kb/articles/mac.html) a try see how to install jruby_art on [netbeans here](https://github.com/ruby-processing/JRubyArt/wiki/Netbeans-as-a-jruby_art-ide).
 
 ### Development version
-Use git to clone repo, you will need an installed version of vanilla processing
+Use git to clone this repo, you will also need an installed version of vanilla processing
 ```bash
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
