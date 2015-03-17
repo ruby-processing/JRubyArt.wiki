@@ -1,10 +1,25 @@
-You will need at least jdk 7 (jre would do if not building from source).
+You will need at least jdk7+.
 For some reason Mac user are big fans of RVM, use that to install jruby.
+
+### Regular install
 
 1. gem install jruby_art --pre
 
 2. k9 setup install (uses curl to download jruby-complete and examples)
 
+### Netbeans install
+
 Otherwise why give [netbeans](https://netbeans.org/kb/articles/mac.html) a try see how to install jruby_art on [netbeans here](https://github.com/ruby-processing/JRubyArt/wiki/Netbeans-as-a-jruby_art-ide).
 
+### Development version
+Use git to clone repo, you will need an installed version of vanilla processing
+```bash
+mkdir ~/.jruby_art
+echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
+cd 'JRubyArt'
+jruby -S rake processing_jars 
+jruby -S rake compile
+jruby -S rake package
+gem install --local pkg/jruby_art-{version}.gem
+```
  
