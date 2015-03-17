@@ -1,5 +1,5 @@
 You will need at least jdk7+.
-For some reason Mac user are big fans of RVM, use that to install jruby.
+For some reason Mac user are big fans of RVM, use that to install jruby (you can get by without jruby install, unless you are building from source).
 
 ### Regular install
 
