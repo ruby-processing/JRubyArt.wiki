@@ -17,9 +17,9 @@ Use git to clone this repo, you will also need an installed version of vanilla p
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
 cd 'JRubyArt'
-jruby -S rake processing_jars 
-jruby -S rake compile
-jruby -S rake package
+jruby -S rake processing_jars # copies required processing jars
+jruby -S rake compile         # compiles vecmath library etc
+jruby -S rake package         # package gem
 gem install --local pkg/jruby_art-{version}.gem
 k9 setup install
 ```
