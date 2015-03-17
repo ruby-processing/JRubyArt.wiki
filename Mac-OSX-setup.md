@@ -21,5 +21,6 @@ jruby -S rake processing_jars
 jruby -S rake compile
 jruby -S rake package
 gem install --local pkg/jruby_art-{version}.gem
+k9 setup install
 ```
  
