@@ -1,7 +1,7 @@
 You will need at least jdk7+.
 For some reason Mac user are big fans of RVM, use that to install jruby (you can get by without jruby install, unless you are building from source, but you need to use `k9 run` to run sketches).
 
-### Regular install
+### Regular install from rubygems.org
 
 1. gem install jruby_art --pre
 
