@@ -15,4 +15,6 @@ k9 setup install
 ```
 
 ### Development version 
-see MacOSX
+see [MacOSX][]
+
+[MacOSX]:https://github.com/ruby-processing/JRubyArt/wiki/Mac-OSX-setup
