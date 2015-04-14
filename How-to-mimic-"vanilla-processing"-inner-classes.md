@@ -1,7 +1,7 @@
 ### Processing inner classes
 Regular processing makes much use of java "inner classes" to make PApplet methods and variables available to the inner classes (with ruby-processing you can `include Processing::Proxy` module to achieve a similar result.
 ### JRubyArt
-In JRubyArt Processing::Proxy module provide similar access, but now implemented using `:method_missing` to access PConstants, also include PConstants (or use PConstants::). However you can use ruby `forwardable` instead, to produce an even more elegant solution (inmho). See Node class below:-
+Since JRubyArt version 0.2.5.pre Processing::Proxy module provide similar access, but now implemented using `:method_missing` to access PConstants, also include PConstants (or use PConstants::). However you can use ruby `forwardable` instead, to produce an even more elegant solution (inmho). See Node class below:-
 ```ruby
 require 'forwardable'
 
