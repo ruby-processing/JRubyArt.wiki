@@ -1,11 +1,11 @@
-You should (like ruby-processing) install [processing-3.0a5][] (this is only required to build latest version from source)
+You should (like ruby-processing) install [processing-3.0a5][] (this is only required to build latest version from source). The current version also requires a version of the processing video library (put video jar as a compile time dependency in the the lib folder, but remove before package wip). Copy contents of video/library to libraries/video/lib before package...
 
 Then create a `~/.jruby_art/config.yml` config file, here is
 what mine looks like on arch-linux
 
 ```ruby
 ---
-PROCESSING_ROOT: /usr/share/processing
+PROCESSING_ROOT: /home/tux/processing-3.0a5
 
 ```
 However unlike ruby-processing, the core jars become part of the gem and PROCESSING_ROOT is not used at runtime.
