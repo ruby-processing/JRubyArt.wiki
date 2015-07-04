@@ -15,7 +15,7 @@ sketchbook_path: /home/tux/sketchbook/
 ### Usage
 Using video and video_event libraries, the video_event allows use of java reflection method `captureEvent`
 ```ruby
-load_library :video, :video_event
+load_libraries :video, :video_event
 
 include_package 'processing.video'
 
