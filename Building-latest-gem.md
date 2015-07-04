@@ -1,3 +1,4 @@
+[![Gem Version](https://badge.fury.io/rb/jruby_art.svg)](http://badge.fury.io/rb/jruby_art)
 ## Requirements
  
  Clone this repository
