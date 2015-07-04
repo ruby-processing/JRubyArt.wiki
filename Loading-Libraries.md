@@ -15,47 +15,48 @@ LIBRARIES_PATH: /home/tux/sketchbook/libraries/
 NB: PROCESSING_ROOT is only required for development
 
 ### Usage
-Using processing-3.0 video library
+Using video and video_event libraries, the video_event allows use of java reflection method `captureEvent`
 ```ruby
-require 'jruby_art'
+load_library :video, :video_event
 
-# Test your Webcam with this sketch
-class TestCapture < Processing::App
-  load_library :video
-  include_package 'processing.video'
-  attr_reader :cam
+include_package 'processing.video'
 
-  def setup
-    size(960, 544)
-    cameras = Capture.list
-    fail 'There are no cameras available for capture.' if (cameras.length == 0)
-    p 'Matching cameras available:'
-    size_pattern = Regexp.new(format('%dx%d', width, height))
-    select = cameras.grep size_pattern # filter available cameras
-    select.uniq.map { |cam| p cam.strip }
-    fail 'There are no matching cameras.' if (select.length == 0)
-    start_capture(select[0])
-  end
+attr_reader :cam
 
-  def start_capture(cam_string)
-    # The camera can be initialized directly using an
-    # element from the array returned by list:
-    @cam = Capture.new(self, cam_string)
-    p format('Using camera %s', cam_string)
-    cam.start
-  end
-
-  def draw
-    return unless cam.available
-    cam.read
-    image(cam, 0, 0)
-    # The following does the same, and is faster when just drawing the image
-    # without any additional resizing, transformations, or tint.
-    # set(0, 0, cam)
-  end
+def setup
+  sketch_title 'Test Capture'
+  cameras = Capture.list
+  fail 'There are no cameras available for capture.' if (cameras.length == 0)
+  p 'Matching cameras available:'
+  size_pattern = Regexp.new(format('%dx%d', width, height))
+  select = cameras.grep size_pattern # filter available cameras
+  select.uniq.map { |cam| p cam.strip }
+  fail 'There are no matching cameras.' if (select.length == 0)
+  start_capture(select[0])
 end
 
-TestCapture.new(title: 'Test Capture')
+def start_capture(cam_string)
+  # The camera can be initialized directly using an
+  # element from the array returned by list:
+  @cam = Capture.new(self, cam_string)
+  p format('Using camera %s', cam_string)
+  cam.start
+end
+
+def draw
+  image(cam, 0, 0)
+  # The following does the same, and is faster when just drawing the image
+  # without any additional resizing, transformations, or tint.
+  # set(0, 0, cam)
+end
+
+def captureEvent(c)
+  c.read
+end
+
+def settings
+  size 960, 544, P2D
+end
 ```
 A custom ruby library 'library/grammar.rb' example
 ```ruby
