@@ -1,4 +1,4 @@
-The following are build into jruby_art as jruby extensions
+The following are build into JRubyArt as jruby extensions
 ### Vector classes
 
 The main purpose of the built Vec2D and Vec3D classes is to provide a more rubified version of the processing PVector class. The PVector class tries to do too much and is used for both 2D and 3D vector work, further it has confusing assortment of static (class) and object methods. 
