@@ -64,7 +64,7 @@ begin_shape # Vec2D example
   end
 end_shape(CLOSE)
 ```
-Initially designed as a convenience function, but it may also be more efficient (less ruby to java conversion). Currently the other implentation of the Render interface is the ShapeRender (but why not to povray obj etc in future). For advanced usage of ShapeRender see [trefoil sketch](https://github.com/ruby-processing/JRubyArt-examples/blob/master/demos/trefoil.rb), extract below, where the 'normals' n0, n1 and n2 are all instance of Vec3D as are the 'points' p0, p1 and p2:-
+Initially designed as a convenience function, but it may also be more efficient (less ruby to java conversion). Currently the other implentation of the Render interface is the ShapeRender (but why not to povray obj etc in future). For advanced usage of ShapeRender see [trefoil sketch](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/demos/graphics/trefoil.rb), extract below, where the 'normals' n0, n1 and n2 are all instance of Vec3D as are the 'points' p0, p1 and p2:-
 ```ruby
 # Triangle p0-p2-p1
       n0.to_normal(renderer)
