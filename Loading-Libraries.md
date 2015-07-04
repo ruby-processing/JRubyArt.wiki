@@ -4,16 +4,14 @@ Like ruby-processing, there is a `load_library` utility, that can be used to loa
 
 2. local java library `library/video/{jars}` one or more jars including those in `lib` sub-folder called using `load_library :video`
 
-3. installed java library `{libraries}/library/video/{jars}` one or more jars including those in `lib` sub-folder. In this case `libraries` defaults to `~/.jruby_art/libraries` but could be configured in  `~/.jruby_art/config.yml to point to wherever vanilla processing libraries are stored.
+3. processing installed java library `{libraries}/library/video/{jars}` one or more jars including those in `lib` sub-folder. This can be configured in  `~/.jruby_art/config.yml to point to wherever vanilla processing libraries are stored.
 ```ruby
 # YAML configuration file for ruby-processing
 # K9_HOME: "/home/ruby193 ... /ruby-processing" #windows users may need to set this
 ---
-PROCESSING_ROOT: /usr/share/processing
-LIBRARIES_PATH: /home/tux/sketchbook/libraries/
+PROCESSING_ROOT: /home/tux/processing-3.0a10 
+sketchbook_path: /home/tux/sketchbook/
 ```
-NB: PROCESSING_ROOT is only required for development
-
 ### Usage
 Using video and video_event libraries, the video_event allows use of java reflection method `captureEvent`
 ```ruby
@@ -61,8 +59,7 @@ end
 A custom ruby library 'library/grammar.rb' example
 ```ruby
 ########################################################
-# Chequer implemented using a grammar library
-# Lindenmayer System in ruby-processing by Martin Prout
+# NB: To be edited refers old arch
 ########################################################
 require 'jruby_art'
 
