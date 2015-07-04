@@ -76,4 +76,4 @@ Initially designed as a convenience function, but it may also be more efficient 
 ```
 ### Other
 
-Also included is a DEGLUT sin/cos lookup table see [clock.rb](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/library/fastmath/clock.rb), an ArcBall functionality see [arcball_box.rb](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/library/vecmath/arcball/arcball_box.rb)
+Also included is a DEGLUT sin/cos lookup table see [clock.rb](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/library/fastmath/clock.rb), and ArcBall functionality see [arcball_box.rb](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/library/vecmath/arcball/arcball_box.rb)
