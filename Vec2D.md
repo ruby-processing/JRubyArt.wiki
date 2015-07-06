@@ -1,5 +1,3 @@
-### Name	
-Vec2D
 ### Examples
 ```ruby
 Vec2D v1, v2;
