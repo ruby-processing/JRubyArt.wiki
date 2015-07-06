@@ -1,11 +1,11 @@
 ### Examples
 ```ruby
-Vec2D v1, v2;
+attr_reader :v1, :v2
 
 def setup
-  noLoop;
-  v1 = Vec2D.new(40, 20)
-  v2 = Vec2D.new(25, 50) 
+  no_loop
+  @v1 = Vec2D.new(40, 20)
+  @v2 = Vec2D.new(25, 50) 
 end
 
 def draw
@@ -13,6 +13,10 @@ def draw
   ellipse(v2.x, v2.y, 12, 12)
   v2.add(v1)
   ellipse(v2.x, v2.y, 24, 24)
+end
+
+def settings
+  size 100, 100
 end
 ```
 ### Description	
