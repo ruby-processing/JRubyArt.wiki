@@ -144,11 +144,11 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 `to_s`	         Returns a representation of the vector as a string
 
-`to_vertex`      See `drawolver.rb` example for usage, sends vector to processing vertex, takes renderer arg.
+`to_vertex`      See `drawolver.rb` example for usage, sends vector to processing vertex, takes a renderer arg.
 
-`to_normal`      See [`trefoil.rb`][] example sends vector to processing normal, takes renderer arg.
+`to_normal`      See [`trefoil.rb`][] example sends vector to processing normal, uses ShapeRenderer.
 
-`to_vertex_uv`   See [`trefoil.rb`][] example
+`to_vertex_uv`   See [`trefoil.rb`][] example, uses ShapeRenderer.
 
 ### Constructor	
 
