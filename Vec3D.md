@@ -146,10 +146,12 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 `to_vertex`      See `drawolver.rb` example for usage, sends vector to processing vertex, takes renderer arg.
 
-`to_normal`      See [`trefoil.rb`](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/demos/graphics/trefoil.rb) example sends vector to processing normal, takes renderer arg.
+`to_normal`      See [`trefoil.rb`][] example sends vector to processing normal, takes renderer arg.
 
-`to_vertex_uv`   See `trefoil.rb` example
+`to_vertex_uv`   See [`trefoil.rb`][] example
 
 ### Constructor	
 
 def initialize(x = 0, y = 0, z = 0)
+
+[`trefoil.rb`]:https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/demos/graphics/trefoil.rb
