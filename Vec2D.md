@@ -33,9 +33,9 @@ copy	Get a copy of the vector
 
 mag	Calculate the magnitude of the vector
 
-`+`	Adds x, y, and z components to a vector, one vector to another, or two independent vectors
+`+`	Adds x, and y components to a vector, one vector to another
 
-`-`	Subtract x, y, and z components from a vector, one vector from another, or two independent vectors
+`-`	Subtract x, and y components from a vector, one vector to another
 
 `*`	Multiply a vector by a scalar
 
