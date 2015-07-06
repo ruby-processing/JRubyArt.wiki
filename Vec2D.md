@@ -26,14 +26,22 @@ y	The y component of the vector
 
 ### Methods	
 set	Set the components of the vector
+
 from_angle	Make a new 2D unit vector from an angle
+
 copy	Get a copy of the vector
+
 mag	Calculate the magnitude of the vector
-+	Adds x, y, and z components to a vector, one vector to another, or two independent vectors
--	Subtract x, y, and z components from a vector, one vector from another, or two independent vectors
-*	Multiply a vector by a scalar
-/	Divide a vector by a scalar
-==      equals values
+
+`+`	Adds x, y, and z components to a vector, one vector to another, or two independent vectors
+
+`-`	Subtract x, y, and z components from a vector, one vector from another, or two independent vectors
+
+`*`	Multiply a vector by a scalar
+
+`/`	Divide a vector by a scalar
+`==`      equals values
+
 dist	Calculate the distance between two points
 dot	Calculate the dot product of two vectors
 cross	Calculate and return the cross product
@@ -48,6 +56,7 @@ lerp	Return a new vector a linear interpolation of a vector to another vector
 lerp!	Linear interpolate the vector to another vector
 angle_between	Calculate and return the angle between two vectors
 to_a	Returns a representation of the vector as an array of Float
+
 ### Constructor	
 
 def initialize(x = 0, y = 0)
