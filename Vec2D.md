@@ -84,5 +84,6 @@ In many of the JRubyArt examples, you will see Vec2D used to describe a position
 `to_s`	         Returns a representation of the vector as a string
 
 ### Constructor	
-
+```ruby
 def initialize(x = 0, y = 0)
+```
