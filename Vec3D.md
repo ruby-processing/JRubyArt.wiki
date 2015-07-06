@@ -146,9 +146,9 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 `to_vertex`      See `drawolver.rb` example for usage, sends vector to processing vertex, takes a renderer arg.
 
-`to_normal`      See [`trefoil.rb`][] example sends vector to processing normal, uses ShapeRenderer.
+`to_normal`      See [`trefoil.rb`][] example sends vector to processing normal, uses a ShapeRenderer.
 
-`to_vertex_uv`   See [`trefoil.rb`][] example, uses ShapeRenderer.
+`to_vertex_uv`   See [`trefoil.rb`][] example, uses a ShapeRenderer.
 
 ### Constructor	
 
