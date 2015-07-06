@@ -98,7 +98,9 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 `copy`, `dup`    Returns a copy of the vector
 
-`mag`	         Calculate the magnitude of the vector
+`mag`	         Returns the magnitude of the vector
+
+`mag_squared`	 Returns the magnitude squared of the vector
 
 `+`	         Adds x, and y components to a vector, one vector to another
 
@@ -109,6 +111,8 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 `/`	         Divide a vector by a scalar
 
 `==`             equals values
+
+`=`              assignment can be used in combination eg `*=` to set vector the result of scalar multiply
 
 `eqls?`          equals values
 
@@ -139,6 +143,12 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 `inspect`        Returns `to_s`
 
 `to_s`	         Returns a representation of the vector as a string
+
+`to_vertex`      See `drawolver.rb` example for usage, sends vector to processing vertex, takes renderer arg.
+
+`to_normal`      See [`trefoil.rb`](https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/demos/graphics/trefoil.rb) example sends vector to processing normal, takes renderer arg.
+
+`to_vertex_uv`   See `trefoil.rb` example
 
 ### Constructor	
 
