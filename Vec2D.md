@@ -20,57 +20,60 @@ A class to describe a two dimensional vector, specifically a Euclidean (also kno
 
 In many of the JRubyArt examples, you will see Vec2D used to describe a position, velocity, or acceleration. For example, if you consider a rectangle moving across the screen, at any given instant it has a position (a vector that points from the origin to its location), a velocity (the rate at which the object's position changes per time unit, expressed as a vector), and acceleration (the rate at which the object's velocity changes per time unit, expressed as a vector). Since vectors represent groupings of values, we cannot simply use traditional addition/multiplication/etc. Instead, we do some `vector` math, which is made easy by the methods inside the Vec2D class (`+, -, /, *` are used nevertheless).
 ### Fields	
-`x`	The x component of the vector
+`x`	         The x component of the vector
 
-`y`	The y component of the vector
+`y`              The y component of the vector
 
 ### Methods	
-`set`	Set the components of the vector
+`set`	         Set the components of the vector
 
-`from_angle`	Make a new 2D unit vector from an angle
+`from_angle`     Make a new 2D unit vector from an angle
 
-`copy`, `dup`	Returns a copy of the vector
+`copy`, `dup`    Returns a copy of the vector
 
-`mag`	Calculate the magnitude of the vector
+`mag`	         Calculate the magnitude of the vector
 
-`+`	Adds x, and y components to a vector, one vector to another
+`+`	         Adds x, and y components to a vector, one vector to another
 
-`-`	Subtract x, and y components from a vector, one vector to another
+`-`	         Subtract x, and y components from a vector, one vector to another
 
-`*`	Multiply a vector by a scalar
+`*`	         Multiply a vector by a scalar
 
-`/`	Divide a vector by a scalar
-`==`      equals values
+`/`	         Divide a vector by a scalar
 
-`dist`	Calculate the distance between two points
+`==`             equals values
 
-`dot`	Calculate the dot product of two vectors
+`dist`	         Calculate the distance between two points
 
-`cross`	Calculate and return the cross product
+`dot`	         Calculate the dot product of two vectors
 
-`normalize`  Returns copy of vector normalized to a length of 1
+`cross`	         Calculate and return the cross product
 
-`normalize!` Normalize the vector to a length of 1
+`normalize`      Returns copy of vector normalized to a length of 1
 
-`limit`	 Limit the magnitude of the vector
+`normalize!`     Normalize the vector to a length of 1
 
-set_mag	 set the vector magnitude to a given scalar (conditionally if block if given)
+`limit`	         Limit the magnitude of the vector
 
-`heading`	Returns the angle of rotation for this vector
+`set_mag`        set the vector magnitude to a given scalar (conditionally if block if given)
 
-`rotate`	Return a copy of the vector rotated by an angle
+`heading`        Returns the angle of rotation for this vector
+
+`rotate`         Return a copy of the vector rotated by an angle
  
-`rotate!`	Rotate the vector by an angle
+`rotate!`        Rotate the vector by an angle
  
-`lerp`	Return a new vector a linear interpolation of a vector to another vector
+`lerp`	         Return a new vector a linear interpolation of a vector to another vector
 
-`lerp!`	Linear interpolate the vector to another vector
+`lerp!`	         Linear interpolate the vector to another vector
 
-`angle_between`	Calculate and return the angle between two vectors
+`angle_between`	 Calculate and return the angle between two vectors
 
-`to_a`	Returns a representation of the vector as an array of Float
+`to_a`	         Returns a representation of the vector as an array of Float
 
-`inspect` and `to_s`	Returns a representation of the vector as a string
+`inspect`        Returns `to_s`
+
+`to_s`	         Returns a representation of the vector as a string
 
 ### Constructor	
 
