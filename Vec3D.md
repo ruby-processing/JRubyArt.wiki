@@ -83,7 +83,7 @@ def recalculate_shape
 end
 ```
 ### Description	
-A class to describe a two dimensional vector, specifically a Euclidean (also known as geometric) vector. A vector is an entity that has both magnitude and direction. The datatype, however, stores the components of the vector (x, y). The magnitude and direction can be accessed via the methods mag and heading.
+A class to describe a three dimensional vector, specifically a Euclidean (also known as geometric) vector. A vector is an entity that has both magnitude and direction. The datatype, however, stores the components of the vector (x, y, z). The magnitude and direction can be accessed via the methods mag and heading.
 
 In many of the JRubyArt examples, you will see Vec3D used to describe a position, velocity, or acceleration. For example, if you consider a rectangle moving across the screen, at any given instant it has a position (a vector that points from the origin to its location), a velocity (the rate at which the object's position changes per time unit, expressed as a vector), and acceleration (the rate at which the object's velocity changes per time unit, expressed as a vector). Since vectors represent groupings of values, we cannot simply use traditional addition/multiplication/etc. Instead, we do some `vector` math, which is made easy by the methods inside the Vec3D class (`+, -, /, *` are used nevertheless).
 ### Fields	
@@ -91,10 +91,10 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 `y`              The y component of the vector
 
+`z`              The z component of the vector
+
 ### Methods	
 `set`	         Set the components of the vector
-
-`from_angle`     Make a new 2D unit vector from an angle
 
 `copy`, `dup`    Returns a copy of the vector
 
@@ -128,12 +128,6 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 `set_mag`        set the vector magnitude to a given scalar (conditionally if block if given)
 
-`heading`        Returns the angle of rotation for this vector
-
-`rotate`         Return a copy of the vector rotated by an angle
- 
-`rotate!`        Rotate the vector by an angle
- 
 `lerp`	         Return a new vector a linear interpolation of a vector to another vector
 
 `lerp!`	         Linear interpolate the vector to another vector
@@ -148,4 +142,4 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 ### Constructor	
 
-def initialize(x = 0, y = 0)
+def initialize(x = 0, y = 0, z = 0)
