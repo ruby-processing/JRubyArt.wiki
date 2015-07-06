@@ -43,6 +43,10 @@ In many of the JRubyArt examples, you will see Vec2D used to describe a position
 
 `==`             equals values
 
+`eqls?`          equals values
+
+`equals`         identity equals
+
 `dist`	         Calculate the distance between two points
 
 `dot`	         Calculate the dot product of two vectors
