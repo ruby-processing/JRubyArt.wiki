@@ -1,6 +1,6 @@
-*** Name	
+### Name	
 Vec2D
-*** Examples
+### Examples
 ```ruby
 Vec2D v1, v2;
 
@@ -17,7 +17,7 @@ def draw
   ellipse(v2.x, v2.y, 24, 24)
 end
 ```
-*** Description	
+### Description	
 A class to describe a two or three dimensional vector, specifically a Euclidean (also known as geometric) vector. A vector is an entity that has both magnitude and direction. The datatype, however, stores the components of the vector (x,y for 2D, and x,y,z for 3D). The magnitude and direction can be accessed via the methods mag and heading.
 
 In many of the JRubyArt examples, you will see Vec2D used to describe a position, velocity, or acceleration. For example, if you consider a rectangle moving across the screen, at any given instant it has a position (a vector that points from the origin to its location), a velocity (the rate at which the object's position changes per time unit, expressed as a vector), and acceleration (the rate at which the object's velocity changes per time unit, expressed as a vector). Since vectors represent groupings of values, we cannot simply use traditional addition/multiplication/etc. Instead, we'll need to do some "vector" math, which is made easy by the methods inside the Vec2D class.
@@ -25,7 +25,7 @@ In many of the JRubyArt examples, you will see Vec2D used to describe a position
 x	The x component of the vector
 y	The y component of the vector
 
-*** Methods	
+### Methods	
 set	Set the components of the vector
 random2D	Make a new 2D unit vector with a random direction.
 random3D	Make a new 3D unit vector with a random direction.
@@ -48,6 +48,6 @@ rotate	Rotate the vector by an angle
 lerp	Linear interpolate the vector to another vector
 angle_between	Calculate and return the angle between two vectors
 to_a	Returns a representation of the vector as an array of Float
-*** Constructor	
+### Constructor	
 
 def initialize(x = 0, y = 0)
