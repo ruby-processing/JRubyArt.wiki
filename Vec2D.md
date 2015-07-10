@@ -53,9 +53,9 @@ In many of the JRubyArt examples, you will see Vec2D used to describe a position
 
 `dist`	         Calculate the distance between two points
 
-`dot`	         Calculate the dot product of two vectors
+`dot`	         Calculate the [dot product](https://en.wikipedia.org/wiki/Dot_product) of two vectors
 
-`cross`	         Calculate and return the cross product
+`cross`	         Calculate and return the [cross product](https://en.wikipedia.org/wiki/Cross_product) of two vectors
 
 `normalize`      Returns copy of vector normalized to a length of 1
 
