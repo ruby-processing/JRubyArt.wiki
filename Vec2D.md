@@ -63,7 +63,7 @@ In many of the JRubyArt examples, you will see Vec2D used to describe a position
 
 `limit`	         Limit the magnitude of the vector
 
-`set_mag`        set the vector magnitude to a given scalar (conditionally if block if given)
+`set_mag`        set the vector magnitude to a given scalar (accepts an optional `block`, which if given should evaluate to a `boolean` to allow conditional setting to eg `max velocity`)
 
 `heading`        Returns the angle of rotation for this vector
 
