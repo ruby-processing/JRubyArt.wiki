@@ -1,9 +1,9 @@
 
  Clone this repository
 
-`jruby-9.0.0.0.rc1+`
+`jruby-9.0.0.0.rc2+`
 
-`processing-3.0a10+`
+`processing-3.0a11+`
 
 `processing video library (processing-3.0a5+)` _install from the processing ide_
 
@@ -16,7 +16,7 @@ Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0a10
+PROCESSING_ROOT: /home/tux/processing-3.0a11
 sketchbook_path: /home/tux/sketchbook
 ```
 
@@ -25,8 +25,8 @@ sketchbook_path: /home/tux/sketchbook
 Manually copy video.jar to lib folder (core.jar should get copied there on build)
 ```bash
  rake # should build the gem and run minitest
- gem install --local jruby_art-0.3.0.gem
- k9 setup install # Downloads and install jruby-complete-9.0.0.0.rc1
+ gem install --local jruby_art-0.3.1.gem
+ k9 setup install # Downloads and install jruby-complete-9.0.0.0.rc2+
 ```
 ## Create sketches from built in templates
 ```bash
