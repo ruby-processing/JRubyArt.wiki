@@ -1,13 +1,13 @@
 
  Clone this repository
 
-`jruby-9.0.0.0.rc2+`
+`jruby-9.0.0.0`
 
 `processing-3.0a11+`
 
 `processing video library (processing-3.0a5+)` _install from the processing ide_
 
-`jdk1.8.0_45+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
+`jdk1.8.0_51+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
 ## Configuration
 
@@ -22,11 +22,11 @@ sketchbook_path: /home/tux/sketchbook
 
 ## Steps 
 
-Manually copy video.jar to lib folder (core.jar should get copied there on build)
+
 ```bash
  rake # should build the gem and run minitest
- gem install --local jruby_art-0.3.1.gem
- k9 setup install # Downloads and install jruby-complete-9.0.0.0.rc2+
+ gem install --local jruby_art-0.4.0.gem
+ k9 setup install # Downloads and install jruby-complete-9.0.0.0
 ```
 ## Create sketches from built in templates
 ```bash
