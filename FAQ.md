@@ -31,7 +31,7 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 **How do I ensure that ruby-complete is used to run a sketch**
 
-Use the `k9 run` command (or run from netbeans) 
+Use the `k9 --nojruby run` command (or set config `JRUBY: 'false'`) 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
