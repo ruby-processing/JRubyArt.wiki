@@ -1,11 +1,20 @@
 You can create template sketches as follows:-
-
 ```bash
-# basic class wrapped sketch
+# basic bare sketch
 k9 create my_sketch 200 200
 ```
 
 ```bash
-# basic class wrapped P3D sketch 
+# basic bare P3D sketch 
 k9 create my_sketch 200 200 p3d
+```
+
+```bash
+# basic class wrapped sketch
+k9 create my_sketch 200 200 --wrap
+```
+
+```bash
+# basic class wrapped P3D sketch 
+k9 create my_sketch 200 200 p3d --wrap
 ```
