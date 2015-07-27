@@ -1,6 +1,6 @@
 ### Debian based system eg Mint, Ubuntu
 Assuming you've got a half decent graphics card (NVIDIA, radeon) you should probably use non-free graphics driver.
-*  Install jruby-1.7.19 to /opt creating symbolic links using update-alternatives for jruby, jgem etc
+*  Install jruby-9.0.0.0 to /opt creating symbolic links using update-alternatives for jruby, jgem etc
 *  Set up `GEM_HOME` and `GEM_PATH` in your `.bashrc` (sensible is `~/.gem/ruby/2.2.0` however use real value for home not ~/)
 *  gem install rake, minitest, bundler whatever you like
 
@@ -10,7 +10,7 @@ As above except `pacman -S jruby` to do system install of latest jruby (you will
 
 ### All
 ```bash
-gem install jruby_art --pre
+gem install jruby_art
 k9 setup install
 ```
 
