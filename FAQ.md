@@ -46,8 +46,4 @@ Create a 'data' folder if you haven't got one already in that folder create a fi
 
 If you are using jdk8 `-XX:+TieredCompilation` is definetly worth trying. Tiered compilation, introduced in Java SE 7, brings client startup speeds to the server VM so this might be particularly interesting to users of 64 bit java (that defaults to server mode).
 
-**Can I write bare-sketches with jruby_art**
-
-Absolutely, but you should use k9 run to run bare-sketches, however you can if you wish convert a bare sketch to a class wrapped sketch using `k9 wrap m_sketch.rb`, please note it is the original that gets change and copy is not preserved.
-
 [signature-specific aliases]:https://github.com/jruby/jruby/wiki/ImprovingJavaIntegrationPerformance/
