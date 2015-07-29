@@ -4,7 +4,7 @@
 
 ### Live Coding
 
-*Ruby-Processing* is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `k9 live`. Once your sketch is running, the full powers of Ruby meta-programming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
+JRubyArt is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `k9 live`. Once your sketch is running, the full powers of Ruby meta-programming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
 ```bash
 >> k9 live contributed/jwishy.rb
 [1] pry(#<Sketch>)> def bluish
