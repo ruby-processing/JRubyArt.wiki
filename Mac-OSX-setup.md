@@ -16,5 +16,6 @@ For some reason Mac user are big fans of RVM, use that to install jruby (you can
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
+echo "JRUBY: 'true'" >> ~/.jruby_art/config.yml
 ```
  
