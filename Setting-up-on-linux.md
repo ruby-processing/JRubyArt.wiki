@@ -14,7 +14,13 @@ gem install jruby_art
 k9 setup install
 ```
 
-### Development version 
-see [MacOSX][], but adjust the PROCESSING_ROOT to match your system.
+### Configuration
+You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
 
-[MacOSX]:https://github.com/ruby-processing/JRubyArt/wiki/Mac-OSX-setup
+```bash
+mkdir ~/.jruby_art
+echo 'PROCESSING_ROOT: /home/tux/ruby-processing3.0a11' >> ~/.jruby_art/config.yml
+echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
+echo "JRUBY: 'false'" >> ~/.jruby_art/config.yml
+```
+ 
