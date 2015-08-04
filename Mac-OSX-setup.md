@@ -11,14 +11,10 @@ For some reason Mac user are big fans of RVM, use that to install jruby (you can
 
 
 
-### Development version
-Use git to clone this repo, you will also need an installed version of vanilla processing
+### Configuration
 ```bash
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
-cd 'JRubyArt'
-rake
-gem install --local pkg/jruby_art-{version}.gem
-k9 setup install
+echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 ```
  
