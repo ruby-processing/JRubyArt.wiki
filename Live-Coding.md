@@ -4,7 +4,7 @@
 
 __TIP__
 
-If you use constants in your sketch, if you use ` ||= ` to define, you can avoid warnings of already defined constants.
+If you use constants in your sketch, use ` ||= ` to define them, and avoid warnings of already defined constants.
 
 ### Live Coding
 
