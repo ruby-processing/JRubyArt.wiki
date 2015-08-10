@@ -23,7 +23,7 @@ This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketch
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
-To view a bunch of methods available `ls` in the pry console, pry aficionados will know more.. (and that there are currently limitations of using pry with jruby).  To use the `pry edit` mode create a class wrapped sketch. See below for usage uses your default editor (vim or emacs are probably the best, preference can be set in `.pryrc` see pry documentation) where open sketch and edit the draw method. Sketch updates on save followed by closing editor (not as clever as JRubyArt `watch` mode).
+To view a bunch of methods available `ls` in the pry console, pry aficionados will know more.. (and that there are currently limitations of using pry with jruby).  To use the `pry edit` mode create a class wrapped sketch. See below for usage uses your default editor (vim or emacs are probably the best, preference can be set in `.pryrc` see pry documentation) where the editor opens with the sketch draw method. Sketch updates on save followed by closing editor (not as clever as JRubyArt `watch` mode).
 ```
 [1] pry(#<Fred>)> edit -p Fred#draw
 ```
