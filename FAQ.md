@@ -1,3 +1,7 @@
+**Why do I need to include settings method in my sketch**
+
+Since processing-3.0 that is where processing expects you to set size/mode/smooth/full_screen, if you are using processing ide this gets hidden from you.
+
 **How can the processing jars be included in the jruby_art gem**
 
 We can do this because by only including the "core" jars, and moving out the samples. Vanilla processing-3.0 is becoming more modular and video and sound libraries are now loaded separately, so we are moving in the same direction.
