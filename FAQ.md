@@ -2,7 +2,7 @@
 
 Since processing-3.0 that is where processing expects you to set size/mode/smooth/full_screen, if you are using processing ide this gets hidden from you.
 
-**How do set sketch title
+**How do set sketch title**
 
 Use `sketch_title` method (in `setup` or `draw`) _uses `surface.set_title` under the hood_
 
