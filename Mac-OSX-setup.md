@@ -7,9 +7,9 @@ For some reason Mac user are big fans of RVM, use that to install jruby (you can
 
 2. gem install jruby_art
 
-3. k9 setup install _uses wget to download jruby-complete_
+3. k9 setup install ( _uses wget to download jruby-complete_ )
 
-4. k9 setup unpack_samples _download and unpack examples_
+4. k9 setup unpack_samples ( _download and unpack examples_ )
 
 ### Configuration
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
