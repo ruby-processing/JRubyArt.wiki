@@ -3,7 +3,7 @@ For some reason Mac user are big fans of RVM, use that to install jruby (you can
 
 ### Regular install from rubygems.org
 
-1. install processing-3.0b2
+1. install processing-3.0b3
 
 2. gem install jruby_art
 
