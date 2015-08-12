@@ -8,6 +8,8 @@ Possibly the perfect solution for windows users, no need for a separate ruby/jru
 
 4. Get the [samples][]
 
+All bets off not working since we reverted to ruby-processing architecture...........
+
 [netbeans]:https://netbeans.org/downloads/index.html
 [ruby-plugin]:http://plugins.netbeans.org/plugin/38549/ruby-and-rails
 [jruby_art.gem]:https://rubygems.org/gems/jruby_art
