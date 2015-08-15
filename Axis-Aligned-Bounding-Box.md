@@ -134,5 +134,5 @@ class Block
     [aabb.center, aabb.extent]
   end
 end
-
 ```
+If you want efficiency (and extensibility) over awesomeness checkout [toxicgem](https://github.com/ruby-processing/toxicgem) (hope I haven't created a name space clash oops?)
