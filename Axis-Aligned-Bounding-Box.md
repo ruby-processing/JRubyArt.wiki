@@ -1,6 +1,6 @@
 Currently this a convenience class and there may be no simple way of creating a jruby extension without giving up the keyword arguments (availability of required keyword args is what attracted me to create class in  first place). There are two ways to create an instance of AABB:-
 
-1. `AABB.new(center: vec1, extent: vec2)` where vec1 and vec2 are 2D vectors ( _use Vec2D for sanity_ )
+1. `AABB.new(center: vec1, extent: vec2)` where vec1 and vec2 are 2D vectors ( _use Vec2D for sanity, ducks allowed but may be incompetent_ )
 
 2. `AABB.from_min_max(min: vec1, max: vec2)` where vec1 and vec2 are 2D vectors ( _use Vec2D for sanity_ )
 
