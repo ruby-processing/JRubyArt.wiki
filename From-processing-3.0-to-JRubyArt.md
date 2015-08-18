@@ -1,14 +1,15 @@
 Here are some the main differences moving from vanilla processing to ruby-processing:-
+1. You should put size, smooth, full_screen in the settings method, not in setup
 
-1. You do not declare types in ruby `vec = PVector.new` instead of `PVector vec = new PVector()` for example, however in this case you should prefer to use [Vec2D and Vec3D][], which are ruby-processing alternatives to PVector (but with methods that are much more ruby-like, and have extended functionality).
+2. You do not declare types in ruby `vec = PVector.new` instead of `PVector vec = new PVector()` for example, however in this case you should prefer to use [Vec2D and Vec3D][], which are ruby-processing alternatives to PVector (but with methods that are much more ruby-like, and have extended functionality).
 
-2. There are no void methods (what's evaluated gets returned without needing an explicit return)
+3. There are no void methods (what's evaluated gets returned without needing an explicit return)
 
-3. Everything is an object (this includes primitive types float, integer etc cf. java) [see more][]
+4. Everything is an object (this includes primitive types float, integer etc cf. java) [see more][]
 
-4. Confusing for beginners and especially pythonistas there is often more than one way to do it
+5. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
-5. Processing makes heavy use of java `inner` classes (to make methods and values somewhat globally available) ruby-processing provides the `Processing::Proxy` mixin to somewhat mimic this behaviour see [app.rb][]. An alternative to consider is to use delegator methods using `extend Forwardable`, requires `require 'forwardable'` see JRubyArt [example][].
+6. Processing makes heavy use of java `inner` classes (to make methods and values somewhat globally available) ruby-processing provides the `Processing::Proxy` mixin to somewhat mimic this behaviour see [app.rb][]. An alternative to consider is to use delegator methods using `extend Forwardable`, requires `require 'forwardable'` see [example][].
 In general you should try and code in regular ruby (in JRubyArt), only using processing shortcuts / methods when you need to (ie when ruby alternatives don't exist, many processing short cuts just aren't needed in ruby, and many are not even available in JRubyArt). From 3. above you should use:-
 
 * `a**b` for `pow(a, b)`  _pow is not available in JRubyArt_
