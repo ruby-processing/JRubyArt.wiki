@@ -29,7 +29,7 @@ Other ruby methods to prefer:-
 * `rand(lo..hi)` to `random(lo, hi)`
 * `puts val` (or even just `p val`) to `println(val)`
 * `p5map(value, start1, stop1, start2, stop2)` replaces `map(x, ...)`
-* `map1d(val, (range1), (range2))` to `map(value, start1, stop1, start2, stop2)`
+* `map1d(val, (range1), (range2))` is a more ruby like alternative (fewer args)
 * `(lo..hi).clip(amt)` to `constrain(amt, lo, hi)` _it is how it is implemented_
 
 The processing `map(value, start1, stop1, start2, stop2)` method is __not__ implemented in JRubyArt, but `p5map` is a direct replacement, but for a more ruby like alternative see `map1d` see [reference][].
