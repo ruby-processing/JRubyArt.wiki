@@ -95,3 +95,8 @@ Pry.start
 exit 
 ```
 
+Edit files with emacs with Pry, put this in ~/.pryrc  
+``` ruby 
+Pry.editor = "emacs" 
+```
+
