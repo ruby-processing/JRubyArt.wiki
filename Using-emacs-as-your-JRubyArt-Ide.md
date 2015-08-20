@@ -73,7 +73,7 @@ The sketch is ready.
 
 1. Hit [F7] to start Ruby.
 2. you can send buffers to the REPL with [C-c][C-l], or the selected code with [C-c][C-r]
-3. Go to the jwishy.rb buffer and do  [C-c][C-l]  (control + c, control + l). 
+3. Go to the jwishy.rb buffer and do  [C-c][C-l] i.e. (control + c, control + l). 
 4. Have fun with the sketch ! You can change @x_wiggle or @y_wiggle and hit [C-c][C-l] to update in real time. 
 5. If you have PRY, you can also interact easily with the sketch values... 
 ``` ruby
