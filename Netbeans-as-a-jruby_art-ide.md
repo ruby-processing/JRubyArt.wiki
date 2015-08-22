@@ -8,7 +8,7 @@ Possibly the perfect solution for windows users, no need for a separate ruby/jru
 
 4. Get the [samples][]
 
-All bets off not working since we reverted to ruby-processing architecture...........
+Use --emacs flag to create netbeans compatible sketches (since jruby_art-0.5.0)
 
 [netbeans]:https://netbeans.org/downloads/index.html
 [ruby-plugin]:http://plugins.netbeans.org/plugin/38549/ruby-and-rails
