@@ -11,8 +11,8 @@ As above except `pacman -S jruby` to do system install of latest jruby (you will
 ### All
 ```bash
 gem install jruby_art
-k9 setup install
-k9 setup unpack_samples
+k9 setup install           # installs jruby-complete
+k9 setup unpack_samples    # unpack samples to rp_samples in HOME directory
 ```
 
 ### Configuration
