@@ -12,6 +12,7 @@ As above except `pacman -S jruby` to do system install of latest jruby (you will
 ```bash
 gem install jruby_art
 k9 setup install
+k9 setup unpack_samples
 ```
 
 ### Configuration
