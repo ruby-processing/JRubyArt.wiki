@@ -24,7 +24,8 @@ sketchbook_path: /home/tux/sketchbook
 
 
 ```bash
- rake # should build the gem and run minitest
+ rake      # should build the gem and run minitest
+ rake spec # NB: run spec tests (if you want) before install!!!
  gem install --local jruby_art-0.4.2.gem
  k9 setup install # Downloads and install jruby-complete-9.0.0.0
 ```
