@@ -52,6 +52,21 @@ C-x #
 ```
 and save buffer, the sketch refreshes with your changes, and you are returned to pry console (and you can repeat at your will, with your changes saved in the temporary file) see also [Using emacs as your JRubyArt Ide][]
 
+### Live Coding Using Vim and Pry
+
+When editing a sketch in ruby use the following command to enter live mode
+```bash
+:!k9 live %
+```
+This opens up the pry shell as with emacs
+
+```
+edit -p MySketch#draw
+```
+opens up a new vim on the draw method, on `:wq` exit sketch is saved to temp and reloads.   
+
+
+
 [Using emacs as your JRubyArt Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
 
 [pry wiki]:https://github.com/pry/pry/wiki
