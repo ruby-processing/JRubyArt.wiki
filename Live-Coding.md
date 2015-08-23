@@ -1,4 +1,4 @@
-## Automatically Reload your Sketch with `k9 watch`
+## Automatically Reload your Sketch with k9 watch
 
 `k9 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `k9 watch` is the best way to quickly prototype a sketch. To guard against running watch mode in a top level directory, we limit the number of files to watch to 20.  To change the number you want to watch, edit ~/.jruby_art/config.yml to include `MAX_WATCH: 100` say.
 
@@ -6,7 +6,7 @@ __TIP__
 
 If you use constants in your sketch, use ` ||= ` to define them, and avoid warnings of already defined constants.
 
-## Impress your friends with live coding using `k9 live`
+## Impress your friends with live coding using k9 live
 
 JRubyArt is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `k9 live`. Once your sketch is running, the full powers of Ruby meta-programming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
 ```bash
