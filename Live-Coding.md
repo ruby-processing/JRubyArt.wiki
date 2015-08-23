@@ -6,7 +6,24 @@ __TIP__
 
 If you use constants in your sketch, use ` ||= ` to define them, and avoid warnings of already defined constants.
 
-### Live Coding
+### Live Coding Using Emacs Client and Pry
+
+First you should set the editor to 'emacsclient' as suggested on [pry wiki]
+```bash
+Pry.config.editor "emacsclient"
+```
+Now fire up emacs and set it to client mode 
+```
+M-x server-start
+```
+Then start the live coding on your sketch (I find class wrapped sketch works best) 
+```bash
+k9 live Fred.rb # in a console
+```
+Once the pry session starts up in the console you can then edit the draw method say:-
+```
+edit -p Fred#draw
+```
 
 JRubyArt is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `k9 live`. Once your sketch is running, the full powers of Ruby meta-programming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
 ```bash
@@ -29,3 +46,4 @@ To view a bunch of methods available `ls` in the pry console, pry aficionados wi
 ```
 
 [pry]:https://github.com/pry/pry/wiki
+
