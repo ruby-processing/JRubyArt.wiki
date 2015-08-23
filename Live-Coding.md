@@ -50,7 +50,9 @@ When you have completed editing
 ```
 C-x #
 ```
-and save buffer, the sketch refreshes with your changes, and you are returned to pry console (and you can repeat at your will, with your changes saved in the temporary file)
+and save buffer, the sketch refreshes with your changes, and you are returned to pry console (and you can repeat at your will, with your changes saved in the temporary file) see also [Using emacs as your JRubyArt Ide][]
+
+[Using emacs as your JRubyArt Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
 
 [pry wiki]:https://github.com/pry/pry/wiki
 
