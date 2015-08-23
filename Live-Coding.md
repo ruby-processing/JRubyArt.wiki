@@ -58,12 +58,12 @@ When editing a sketch in ruby use the following command to enter live mode
 ```bash
 :!k9 live %
 ```
-This opens up the pry shell as with emacs
+This opens up the pry shell as with emacs in pry shell enter following pry shell
 
 ```
 edit -p MySketch#draw
 ```
-opens up a new vim on the draw method, on `:wq` exit sketch is saved to temp and reloads.   
+this opens up a new vim on the draw method, on `:wq` exit of vim the sketch is saved to temp and reloads. Possibly because you started off in vim, you can return and re-edit the draw method, which retains your last changes...   
 
 
 
