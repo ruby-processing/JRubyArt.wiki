@@ -16,7 +16,7 @@ Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0b3
+PROCESSING_ROOT: /home/tux/processing-3.0b5
 sketchbook_path: /home/tux/sketchbook
 ```
 
@@ -24,7 +24,7 @@ sketchbook_path: /home/tux/sketchbook
 
 
 ```bash
- rake      # should build the gem and run minitest
+ rake      # compiles and builds rpextras (from source) depends on config, before building gem
  rake spec # NB: run spec tests (if you want) before install!!!
  gem install --local jruby_art-0.4.2.gem
  k9 setup install # Downloads and install jruby-complete-9.0.0.0
