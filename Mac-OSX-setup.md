@@ -1,9 +1,9 @@
 You will need at least jdk8+.
-For some reason Mac user are big fans of RVM, and use that to install jruby (but you might find it difficult to install jruby-9.0.0.0 release with rvm, personally I think rvm sucks, and is best avoided rbenv is probably better but you might not really need either crutch).
+For some reason Mac user are big fans of RVM, and use that to install jruby (but you might find it difficult to install jruby-9.0.1.0 release with rvm, personally I think rvm sucks, and is best avoided rbenv is probably better but you might not really need either crutch).
 
 ### Regular install from rubygems.org
 
-1. install processing-3.0b4
+1. install processing-3.0b6
 
 2. gem install jruby_art
 
