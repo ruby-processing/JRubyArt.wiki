@@ -3,9 +3,9 @@
 
 `jruby-9.0.1.0`
 
-`processing-3.0b5+`
+`processing-3.0b6+`
 
-`processing video library (processing-3.0a5+)` _install from the processing ide_
+`processing video library (processing-3.0a6+)` _install from the processing ide_
 
 `jdk1.8.0_60+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
@@ -16,7 +16,7 @@ Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0b5
+PROCESSING_ROOT: /home/tux/processing-3.0b6
 sketchbook_path: /home/tux/sketchbook
 ```
 
@@ -26,7 +26,7 @@ sketchbook_path: /home/tux/sketchbook
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  rake spec # NB: run spec tests (if you want) before install!!!
- gem install --local jruby_art-0.6.0.gem
+ gem install --local jruby_art-0.7.0.gem
  k9 setup install # Downloads and install jruby-complete-9.0.1.0
 ```
 ## Create sketches from built in templates
