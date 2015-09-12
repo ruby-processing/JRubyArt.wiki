@@ -1,6 +1,6 @@
 ### Debian based system eg Mint, Ubuntu
 Assuming you've got a half decent graphics card (NVIDIA, radeon) you should probably use non-free graphics driver.
-*  Install jruby-9.0.0.0 to /opt creating symbolic links using update-alternatives for jruby, jgem etc
+*  Install jruby-9.0.1.0 to /opt creating symbolic links using update-alternatives for jruby, jgem etc
 *  Set up `GEM_HOME` and `GEM_PATH` in your `.bashrc` (sensible is `~/.gem/ruby/2.2.0` however use real value for home not ~/)
 *  gem install rake, minitest, bundler whatever you like
 
@@ -20,7 +20,7 @@ You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATC
 
 ```bash
 mkdir ~/.jruby_art
-echo 'PROCESSING_ROOT: /home/tux/ruby-processing3.0b3' >> ~/.jruby_art/config.yml
+echo 'PROCESSING_ROOT: /home/tux/ruby-processing3.0b6' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 echo "JRUBY: 'false'" >> ~/.jruby_art/config.yml
 ```
