@@ -11,4 +11,4 @@ See [linux][], [macosx][] and [windows][]
 
 [linux]:https://github.com/ruby-processing/JRubyArt/wiki/Setting-up-on-linux
 [macosx]:https://github.com/ruby-processing/JRubyArt/wiki/Mac-OSX-setup
-[windows]
+[windows]:https://github.com/ruby-processing/JRubyArt/wiki/Windows-setup
