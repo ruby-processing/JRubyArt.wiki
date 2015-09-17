@@ -7,4 +7,6 @@ See
 ### Install JRubyArt
 `gem install jruby_art`
 ### Configure JRubyArt
-See
+See [linux][]
+
+[linux]:https://github.com/ruby-processing/JRubyArt/wiki/Setting-up-on-linux
