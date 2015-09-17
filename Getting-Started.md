@@ -1,5 +1,5 @@
 ### Install processing-3.0
-See
+See [install processing][]
 ### Install jdk8
 See
 ### Install jruby-9.0.1.0 (or MRI ruby-2.1+ is OK to get your feet wet)
@@ -12,3 +12,4 @@ See [linux][], [macosx][] and [windows][]
 [linux]:https://github.com/ruby-processing/JRubyArt/wiki/Setting-up-on-linux
 [macosx]:https://github.com/ruby-processing/JRubyArt/wiki/Mac-OSX-setup
 [windows]:https://github.com/ruby-processing/JRubyArt/wiki/Windows-setup
+[install processing]:https://www.processing.org/tutorials/gettingstarted/
