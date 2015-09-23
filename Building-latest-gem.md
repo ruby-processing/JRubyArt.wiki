@@ -3,7 +3,7 @@
 
 `jruby-9.0.1.0`
 
-`processing-3.0b6+`
+`processing-3.0b7+`
 
 `processing video library (processing-3.0a6+)` _install from the processing ide_
 
@@ -16,7 +16,7 @@ Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0b6
+PROCESSING_ROOT: /home/tux/processing-3.0b7
 sketchbook_path: /home/tux/sketchbook
 ```
 
