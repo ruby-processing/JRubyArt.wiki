@@ -20,7 +20,7 @@ You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATC
 
 ```bash
 mkdir ~/.jruby_art
-echo 'PROCESSING_ROOT: /home/tux/ruby-processing3.0b7' >> ~/.jruby_art/config.yml
+echo 'PROCESSING_ROOT: /home/tux/ruby-processing-3.0' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 echo "JRUBY: 'false'" >> ~/.jruby_art/config.yml
 ```
