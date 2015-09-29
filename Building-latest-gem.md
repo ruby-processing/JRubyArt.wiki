@@ -3,9 +3,9 @@
 
 `jruby-9.0.1.0`
 
-`processing-3.0b7+`
+`processing-3.0`
 
-`processing video library (processing-3.0a6+)` _install from the processing ide_
+`processing video library (processing-3.0)` _install from the processing ide_
 
 `jdk1.8.0_60+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
@@ -50,7 +50,7 @@ def draw
   ellipse width / 2, height / 2, 300, 200
 end
 
-# size goes here since processing-3.0a10, the processing guys hide this
+# size goes here since processing-3.0, the processing guys hide this
 # by doing pre-processing on the pde file (check the java output).
 # FX2D works better for me (on linux) than JAVA2D with Ben Fry current loop() kludge
 def settings
