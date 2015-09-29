@@ -13,11 +13,21 @@
 
 Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby-processing install
 
+Typical linux version
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
 PROCESSING_ROOT: /home/tux/processing-3.0
 sketchbook_path: /home/tux/sketchbook
+```
+
+Typical macosx version
+```yaml
+# YAML configuration file for jruby_art
+# K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
+PROCESSING_ROOT: /Applications/Processing.app/Contents/Java
+sketchbook_path: # (as set by user in processing ide or see preferences.txt)
+MAX_WATCH: 30
 ```
 
 ## Steps 
