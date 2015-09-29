@@ -16,7 +16,7 @@ Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0b7
+PROCESSING_ROOT: /home/tux/processing-3.0
 sketchbook_path: /home/tux/sketchbook
 ```
 
