@@ -32,10 +32,8 @@ MAX_WATCH: 30
 
 ## Steps 
 
-
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- rake spec # NB: run spec tests (if you want) before install!!!
  gem install --local jruby_art-0.9.0.gem
  k9 setup install # Downloads and install jruby-complete-9.0.1.0
 ```
