@@ -3,8 +3,8 @@ Some kind windows expert will edit this
 You need to install java8 and processing-3.0 and have some form of ruby installed, and ideally wget:-
 Important you need to have a configuration file "~/.jruby_art/config.yml" that looks something like the following where USER is changed to real user name, and we assume you've installed processing-3.0 under PROGRAMS, Java (it is a good ide not to have spaces in folder names, but if you do make sure to use quotes).
 ```yaml
-PROCESSING_ROOT: "C://PROGRAMS//Java//Processing"
-sketchbook: "C://USER//Documents//Processing"
+PROCESSING_ROOT: "C:\PROGRAMS\Java\Processing" # just a suggestion
+sketchbook: "C:\Users\USER\Documents\Processing" # you may have set a different location
 ```
 Install JRubyArt gem
 ```bash
