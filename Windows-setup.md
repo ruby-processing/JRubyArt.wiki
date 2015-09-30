@@ -5,6 +5,7 @@ Important you need to have a configuration file "~/.jruby_art/config.yml" that l
 ```yaml
 PROCESSING_ROOT: "C:\PROGRAMS\Java\Processing" # just a suggestion
 sketchbook: "C:\Users\USER\Documents\Processing" # you may have set a different location
+# JRUBY: false # uncomment to use jruby-complete by default especially if you haven't installed jruby
 ```
 Install JRubyArt gem
 ```bash
