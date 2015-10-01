@@ -9,6 +9,8 @@ Welcome to the JRubyArt wiki!
 * [Using-netbeans-as-your-JRubyArt-Ide][]
 * [[Using-emacs-as-your-JRubyArt-Ide]]
 * [[Setting-up-on-linux]]
+* [[Setting-up-on-windows]]
+* [[Setting-up-on-macosx]]
 * [[FAQ]]
 
 [Using-jEdit-as-your-JRubyArt-Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-jEdit-as-your-JrubyArt-Id
