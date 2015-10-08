@@ -34,6 +34,11 @@ Other ruby methods to prefer:-
 
 The processing `map(value, start1, stop1, start2, stop2)` method is __not__ implemented in JRubyArt, but `p5map` is a direct replacement, but for a more ruby like alternative see `map1d` see [reference][].
 
+### Mainly for benefit of Mac users with a retina display
+
+The place to set [`pixel_density`][pixel] is in settings (after size would be a good place). So if you've got a retina display add `pixel_density(2)` in the settings method.
+
+[pixel]:https://processing.org/reference/pixelDensity_.html
 [Vec2D and Vec3D]:Vecmath-Methods
 [app.rb]:https://github.com/ruby-processing/JRubyArt/blob/master/lib/jruby_art/app.rb
 [example]:http://learning-ruby-processing.blogspot.co.uk/2015/04/using-delegators-in-jrubyart-where.html?spref=tw
