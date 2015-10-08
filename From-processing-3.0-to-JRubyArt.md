@@ -34,7 +34,7 @@ Other ruby methods to prefer:-
 
 The processing `map(value, start1, stop1, start2, stop2)` method is __not__ implemented in JRubyArt, but `p5map` is a direct replacement, but for a more ruby like alternative see `map1d` see [reference][].
 
-### Mainly for benefit of Mac users with a retina display
+### Mainly for benefit of Mac users with a retina display (also Windows High-DPI)
 
 The place to set [`pixel_density`][pixel] is in settings (after size would be a good place). So if you've got a retina display add `pixel_density(2)` in the settings method.
 
