@@ -21,3 +21,8 @@ echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 echo "JRUBY: 'false'" >> ~/.jruby_art/config.yml
 ```
  
+Or you could try running our vanilla processing [configuration sketch][sketch] from processing ide.
+
+[sketch]:https://github.com/ruby-processing/Example-Sketches/blob/master/samples/JRubyArt/JRubyArt.pde
+ 
+
