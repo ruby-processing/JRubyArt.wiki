@@ -8,6 +8,12 @@ PROCESSING_ROOT: "C:\PROGRAMS\Java\Processing" # just a suggestion
 sketchbook: "C:\Users\USER\Documents\Processing" # you may have set a different location
 # JRUBY: false # uncomment to use jruby-complete by default especially if you haven't installed jruby
 ```
+
+Or you could try running our vanilla processing [configuration sketch][sketch] from processing ide.
+
+[sketch]:https://github.com/ruby-processing/Example-Sketches/blob/master/samples/JRubyArt/JRubyArt.pde
+ 
+
 Install JRubyArt gem
 ```bash
 gem install jruby_art
