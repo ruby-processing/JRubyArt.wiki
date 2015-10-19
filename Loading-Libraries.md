@@ -9,7 +9,7 @@ Like ruby-processing, there is a `load_library` utility, that can be used to loa
 # YAML configuration file for ruby-processing
 # K9_HOME: "/home/ruby193 ... /ruby-processing" #windows users may need to set this
 ---
-PROCESSING_ROOT: /home/tux/processing-3.0b6 
+PROCESSING_ROOT: /home/tux/processing-3.0 
 sketchbook_path: /home/tux/sketchbook/
 ```
 ### Usage
