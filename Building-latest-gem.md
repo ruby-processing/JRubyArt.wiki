@@ -1,13 +1,13 @@
 
  Clone this repository
 
-`jruby-9.0.1.0`
+`jruby-9.0.3.0`
 
 `processing-3.0`
 
 `processing video library (processing-3.0)` _install from the processing ide_
 
-`jdk1.8.0_60+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
+`jdk1.8.0_65+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
 ## Configuration
 
@@ -35,11 +35,11 @@ MAX_WATCH: 30
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-0.9.0.gem
- k9 setup install # Downloads and install jruby-complete-9.0.1.0
+ k9 setup install # Downloads and install jruby-complete-9.0.3.0
 ```
 ## Create sketches from built in templates
 ```bash
-k9 create fred 200, 200               # basic FX2D sketch fred.rb
+k9 create fred 200, 200               # basic sketch fred.rb
 k9 create fred 200, 200, p2d          # basic P2D sketch fred.rb
 k9 create fred 200, 200 --wrap        # class wrapped FX2D sketch fred.rb
 k9 create fred 200, 200, p2d --wrap   # class wrapped P2D sketch fred.rb
@@ -60,9 +60,8 @@ end
 
 # size goes here since processing-3.0, the processing guys hide this
 # by doing pre-processing on the pde file (check the java output).
-# FX2D works better for me (on linux) than JAVA2D with Ben Fry current loop() kludge
 def settings
-  size 400, 300, FX2D
+  size 400, 300
 end
 ```
 ## Run Sketch
@@ -70,7 +69,7 @@ end
 or
 `k9 --nojruby run sketch.rb`
 
-be prepared to KILL the odd java process (that doesn't exit cleanly all the time), watch seems now to work (but no easy way of disposing last window) failing
+be prepared to KILL the 'rare' java process (that doesn't exit cleanly all the time), watch seems now to work 
 
 ## Watch sketches
 ```bash
