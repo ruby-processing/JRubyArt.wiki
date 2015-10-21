@@ -2,7 +2,7 @@
 See [install processing][]
 ### Install jdk8
 See [install jdk8][]
-### Install jruby-9.0.1.0 (or MRI ruby-2.1+ is OK to get your feet wet)
+### Install jruby-9.0.3.0 (or MRI ruby-2.1+ is OK to get your feet wet)
 See [install jruby][]
 ### Install JRubyArt
 `gem install jruby_art`
