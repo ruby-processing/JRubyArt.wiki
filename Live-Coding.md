@@ -30,7 +30,7 @@ To view a bunch of methods available `ls` in the pry console, pry aficionados wi
 
 ### Live Coding Using Emacs Client and Pry
 
-First you should set the editor to 'emacsclient' as suggested on [pry wiki][]
+First you should set the editor to 'emacsclient' as suggested on [pry wiki][]. NB this is different from the [customised emacs setup][].
 ```bash
 Pry.config.editor "emacsclient"
 ```
@@ -66,7 +66,7 @@ edit -p MySketch#draw
 this opens up a new vim on the draw method, on `:wq` exit of vim the sketch is saved to temp and reloads. Possibly because you started off in vim, you can return and re-edit the draw method, which retains your last changes...   
 
 
-
+[customised emacs setup]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
 [Using emacs as your JRubyArt Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
 [pry]:https://github.com/pry/pry/
 [pry wiki]:https://github.com/pry/pry/wiki
