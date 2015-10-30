@@ -19,7 +19,7 @@ JRubyArt is a playground for live coding. Sketches can be loaded into an interac
 => [0.5, 0.5, 0.5, 0.5]
 ```
 
-This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketches/blob/master/samples/contributed/jwishy.rb) example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse.  We then set background color by changing the `back_color variable, you also need to move alpha slider to 0.03 or so to get the following look to your sketch:-
+This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketches/blob/master/samples/contributed/jwishy.rb) example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse.  We then set background color by changing the `back_color` variable, you also need to move alpha slider to 0.03 or so to get the following look to your sketch:-
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
