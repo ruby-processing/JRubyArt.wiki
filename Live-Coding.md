@@ -50,7 +50,7 @@ When you have completed editing
 ```
 C-x #
 ```
-and save buffer, the sketch refreshes with your changes, and you are returned to pry console (and you can repeat at your will, with your changes saved in the temporary file) see also [Using emacs as your JRubyArt Ide][]
+and save buffer, the sketch refreshes with your changes, and you are returned to pry console (and you can repeat at your will, with your changes saved in the temporary file) see also a [customised emacs setup][].
 
 ### Live Coding Using Vim and Pry
 
@@ -67,7 +67,6 @@ this opens up a new vim on the draw method, on `:wq` exit of vim the sketch is s
 
 
 [customised emacs setup]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
-[Using emacs as your JRubyArt Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
 [pry]:https://github.com/pry/pry/
 [pry wiki]:https://github.com/pry/pry/wiki
 
