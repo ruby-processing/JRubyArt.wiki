@@ -68,6 +68,6 @@ this opens up a new vim on the draw method, on `:wq` exit of vim the sketch is s
 
 
 [Using emacs as your JRubyArt Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
-
+[pry]:https://github.com/pry/pry/
 [pry wiki]:https://github.com/pry/pry/wiki
 
