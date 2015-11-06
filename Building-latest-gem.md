@@ -5,6 +5,8 @@
 
 `processing-3.0`
 
+`maven-3.3.3+`
+
 `processing video library (processing-3.0)` _install from the processing ide_
 
 `jdk1.8.0_65+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
