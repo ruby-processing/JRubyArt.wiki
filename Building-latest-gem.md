@@ -13,12 +13,12 @@ Install processing and maven (ruby-2.1+ is assumed to be installed)
 
 Edit `pom.xml` to match your OS and setup
 
-eg for most linux distributions edit processing home (substitute real user name for tux)
+eg for most linux distributions edit processing home (substitute real user name for `${user.name}` if you like)
 
 ```xml
 <properties>
 ...
-<processing.home>/home/tux/processing-3.0.1</processing.home>
+<processing.home>${user.home}/processing-3.0.1</processing.home>
 ...
 </properties>
 ```
