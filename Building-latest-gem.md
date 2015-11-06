@@ -13,6 +13,16 @@ Install processing and maven (ruby-2.1+ is assumed to be installed)
 
 Edit `pom.xml` to match your OS and setup
 
+eg for most linux distributions edit processing home
+
+```xml
+<properties>
+...
+<processing.home>/home/tux/processing-3.0.1</processing.home>
+...
+</properties>
+```
+
 ## Optional Configuration ( _but required once installed_ )
 
 Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby-processing install
