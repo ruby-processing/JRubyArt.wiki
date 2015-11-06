@@ -13,7 +13,7 @@ Install processing and maven (ruby-2.1+ is assumed to be installed)
 
 Edit `pom.xml` to match your OS and setup
 
-eg for most linux distributions edit processing home (substitute real user name for `${user.name}` if you like)
+eg for most linux distributions edit processing home (substitute real user name for `${user.home}` if you like)
 
 ```xml
 <properties>
