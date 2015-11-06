@@ -1,9 +1,9 @@
 
  Clone this repository
 
-`jruby-9.0.3.0`
+Install processing and maven (ruby-2.1 is assumed to be installed)
 
-`processing-3.0`
+`processing-3.0.1`
 
 `maven-3.3.3+`
 
