@@ -1,7 +1,7 @@
 
  Clone this repository
 
-Install processing and maven (ruby-2.1 is assumed to be installed)
+Install processing and maven (ruby-2.1+ is assumed to be installed)
 
 `processing-3.0.1`
 
