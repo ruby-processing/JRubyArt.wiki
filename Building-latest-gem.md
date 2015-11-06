@@ -11,7 +11,9 @@
 
 `jdk1.8.0_65+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
-## Configuration
+Edit `pom.xml` to match your OS and setup
+
+## Optional Configuration ( _but required once installed_ )
 
 Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby-processing install
 
@@ -36,7 +38,7 @@ MAX_WATCH: 30
 
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.0.0.gem
+ gem install --local jruby_art-1.0.1.gem
  k9 setup install # Downloads and install jruby-complete-9.0.3.0
 ```
 ## Create sketches from built in templates
