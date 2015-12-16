@@ -20,6 +20,8 @@ eg for most linux distributions edit processing home (substitute real user name 
 ...
 <processing.home>${user.home}/processing-3.0.1</processing.home>
 ...
+<sketchbook.home>${user.home}/sketchbook3</sketchbook.home>
+...
 </properties>
 ```
 
@@ -31,8 +33,8 @@ Typical linux version
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0
-sketchbook_path: /home/tux/sketchbook
+PROCESSING_ROOT: /home/tux/processing-3.0.1
+sketchbook_path: /home/tux/sketchbook3
 ```
 
 Typical macosx version
