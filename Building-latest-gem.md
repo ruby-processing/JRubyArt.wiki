@@ -7,7 +7,7 @@ Install processing and maven (ruby-2.1+ is assumed to be installed)
 
 `maven-3.3.3+`
 
-`processing video library (processing-3.0)` _install from the processing ide_
+`processing video library (processing-3.0.1)` _install from the processing ide_
 
 `jdk1.8.0_65+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
@@ -51,7 +51,7 @@ MAX_WATCH: 30
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-1.0.1.gem
- k9 setup install # Downloads and install jruby-complete-9.0.3.0
+ k9 setup install # Downloads and install jruby-complete-9.0.4.0
 ```
 ## Create sketches from built in templates
 ```bash
