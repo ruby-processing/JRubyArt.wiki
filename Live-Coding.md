@@ -32,7 +32,7 @@ To view a bunch of methods available `ls` in the pry console, pry aficionados wi
 
 First you should set the editor to 'emacsclient' as suggested on [pry wiki][]. NB this is different from the [customised emacs setup][].
 ```bash
-Pry.config.editor "emacsclient"
+Pry.config.editor = "emacsclient"
 ```
 Now fire up emacs and set it to client mode 
 ```
