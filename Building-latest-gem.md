@@ -13,7 +13,7 @@ Install maven (ruby-2.1+ is assumed to be installed)
 
 Regular Minitests tests should run and pass, but the sketch tests will fail without the optional configuration, which will be needed runtime:-
 
-## Optional Configuration ( _but required for installation_ )
+### Optional Configuration ( _but required for installation_ )
 
 You should install processing-3.0.1 and the video library independently (although for build these are now pulled from maven central) further tests may not work without them?
 
