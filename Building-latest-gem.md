@@ -35,7 +35,7 @@ PROCESSING_ROOT: /Applications/Processing.app/Contents/Java
 sketchbook_path: # (as set by user in processing ide or see preferences.txt)
 MAX_WATCH: 30
 ```
-warning: if you used homebrew to install processing prefix /Application with your home directory
+**warning:** if you used homebrew to install processing prefix `/Application` with your home directory
 ## Steps 
 
 ```bash
