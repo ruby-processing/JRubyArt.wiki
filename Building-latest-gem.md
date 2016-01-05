@@ -1,35 +1,25 @@
 
  Clone this repository
 
-Install processing and maven (ruby-2.1+ is assumed to be installed)
-
-`processing-3.0.1`
+Install maven (ruby-2.1+ is assumed to be installed)
 
 `maven-3.3.3+`
 
-`processing video library (processing-3.0.1)` _install from the processing ide_
-
 `jdk1.8.0_65+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
-Edit `pom.xml` to match your OS and setup
+`cd JRubyArt`
 
-eg for most linux distributions edit both processing home, and sketchbook home (substitute real user name for `${user.home}` if you like)
+`rake`
 
-```xml
-<properties>
-...
-<processing.home>${user.home}/processing-3.0.1</processing.home>
-...
-<sketchbook.home>${user.home}/sketchbook3</sketchbook.home>
-...
-</properties>
-```
+Regular Minitests tests should run and pass, but the sketch tests will fail without the optional configuration, which will be needed runtime:-
 
-## Optional Configuration ( _but required once installed_ )
+## Optional Configuration ( _but required for installation_ )
 
-Config file is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby-processing install
+You should install processing-3.0.1 and the video library independently (although for build these are now pulled from maven central) further tests may not work without them?
 
-Typical linux version
+**Config file** is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby-processing install
+
+**Typical linux version**
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
@@ -37,7 +27,7 @@ PROCESSING_ROOT: /home/tux/processing-3.0.1
 sketchbook_path: /home/tux/sketchbook3
 ```
 
-Typical macosx version
+**Typical macosx version**
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
