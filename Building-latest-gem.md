@@ -40,7 +40,7 @@ warning: if you used homebrew to install processing prefix /Application with you
 
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.0.2.gem
+ gem install --local jruby_art-1.0.3.gem
  k9 setup install # Downloads and install jruby-complete-9.0.4.0
 ```
 ## Create sketches from built in templates
