@@ -90,3 +90,11 @@ k9 watch sketch.rb # don't try and change render mode, or use the FX2D render mo
 ## Conversion Tool
 
 I wrote this little script to convert sketches from ruby-processing (processing-2) to jruby_art (processing-3.0) [here](https://gist.github.com/monkstone/1a658bdda4ea21c204c5)
+
+### Javadocs RPExtras
+
+The javadocs for rpextra can be generated as follows:-
+```bash
+mvn javadoc:javadoc # see target site
+```
+But here is link to [already created javadocs](http://ruby-processing.github.io/JRubyArt/) note links to jruby and processing api...
