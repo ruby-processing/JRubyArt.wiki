@@ -15,7 +15,9 @@ Regular Minitests tests should run and pass, but the sketch tests will fail with
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.0.1 and the video library independently (although for build these are now pulled from maven central) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.0.5.0+, but in case you don't add `JRUBY: 'false'` to config.yml.
+You should install processing-3.0.2 and the video library independently (maven central only has 3.0.1) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.0.5.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
+
+NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
 **Config file** is `config.yml` in `~/.jruby_art folder` so can co-exist with a ruby-processing install
 
@@ -23,7 +25,7 @@ You should install processing-3.0.1 and the video library independently (althoug
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.0.1
+PROCESSING_ROOT: /home/tux/processing-3.0.2
 sketchbook_path: /home/tux/sketchbook3
 # JRUBY: 'false'
 ```
