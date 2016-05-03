@@ -5,7 +5,7 @@ Install maven (ruby-2.1+ is assumed to be installed)
 
 `maven-3.3.3+`
 
-`jdk1.8.0_65+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
+`jdk1.8.0_92+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
 `cd JRubyArt`
 
@@ -15,7 +15,7 @@ Regular Minitests tests should run and pass, but the sketch tests will fail with
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.0.2 and the video library independently (maven central only has 3.0.1) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.0.5.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
+You should install processing-3.0.2 and the video library independently (maven central only has 3.0.1) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.0.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
@@ -44,7 +44,7 @@ MAX_WATCH: 30
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-1.0.3.gem
- k9 setup install # Downloads and install jruby-complete-9.0.5.0
+ k9 setup install # Downloads and install jruby-complete-9.1.0.0
 ```
 ## Create sketches from built in templates
 ```bash
