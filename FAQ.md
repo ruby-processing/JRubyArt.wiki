@@ -39,7 +39,7 @@ Use the `k9 --nojruby run` command (or set config `JRUBY: 'false'`)
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
-* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches jruby-complete is required. 
+* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches jruby-complete is required. However since jruby_art-1.1.0 use of the `data_path` wrapper to access shaders / images it is not usually necessary to use jruby-complete.
 
 **How do increase the memory limit?**
 
