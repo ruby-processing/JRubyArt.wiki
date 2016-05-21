@@ -15,7 +15,7 @@ Regular Minitests tests should run and pass, but the sketch tests will fail with
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.1.1 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.0.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
+You should install processing-3.1.1 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.1.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
@@ -43,8 +43,8 @@ MAX_WATCH: 30
 
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.0.8.gem
- k9 setup install # Downloads and install jruby-complete-9.1.0.0
+ gem install --local jruby_art-1.1.0.gem
+ k9 setup install # Downloads and install jruby-complete-9.1.1.0
 ```
 ## Create sketches from built in templates
 ```bash
@@ -56,7 +56,7 @@ k9 create fred 200, 200, p2d --wrap   # class wrapped P2D sketch fred.rb
 
 ## Simple Sketch
 ```ruby
-# :sketch_title belongs in setup it is a convenience method of jruby_art-3.0
+# :sketch_title belongs in setup it is a convenience method of jruby_art
 def setup
   sketch_title 'My Sketch'
 end
@@ -87,7 +87,7 @@ k9 watch sketch.rb # don't try and change render mode, or use the FX2D render mo
 
 ## Example sketches
 
-[Worked Examples](https://github.com/jruby_art/samples4jruby_art3) more to follow, feel free to add your own, especially ruby-2.1+ syntax now we can. These can now be downloaded using `k9 setup unpack_samples` please move existing rp_samples.
+[Worked Examples](https://github.com/jruby_art/samples4jruby_art3) more to follow, feel free to add your own, especially ruby-2.2+ syntax now we can. These can now be downloaded using `k9 setup unpack_samples` please move existing rp_samples.
 
 ## Conversion Tool
 
