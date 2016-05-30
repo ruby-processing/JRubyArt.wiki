@@ -15,7 +15,7 @@ Regular Minitests tests should run and pass, but the sketch tests will fail with
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.1.1 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.1.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
+You should install processing-3.1.1 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.2.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
@@ -44,7 +44,7 @@ MAX_WATCH: 30
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-1.1.0.gem
- k9 setup install # Downloads and install jruby-complete-9.1.1.0
+ k9 setup install # Downloads and install jruby-complete-9.1.2.0
 ```
 ## Create sketches from built in templates
 ```bash
