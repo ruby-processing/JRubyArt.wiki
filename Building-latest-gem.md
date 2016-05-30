@@ -43,7 +43,7 @@ MAX_WATCH: 30
 
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.1.0.gem
+ gem install --local jruby_art-1.1.2.gem
  k9 setup install # Downloads and install jruby-complete-9.1.2.0
 ```
 ## Create sketches from built in templates
