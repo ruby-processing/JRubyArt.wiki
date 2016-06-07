@@ -12,6 +12,7 @@ For some reason Mac user are big fans of RVM, and use that to install jruby (but
 4. k9 setup unpack_samples ( _download and unpack examples_ )
 
 ### Configuration
+From jruby-art-1.1.2 you can use `k9 setup install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
 
 ```bash
