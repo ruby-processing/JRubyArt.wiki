@@ -13,7 +13,7 @@ Also unpacks samples ( _and attempts to create_ `~/.jruby_art/config.yml` if it 
 
 ### Configuration
 From jruby-art-1.2 you can use `k9 --install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
-You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
+You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 32 unless set here
 
 ```bash
 mkdir ~/.jruby_art
