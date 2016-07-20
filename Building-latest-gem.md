@@ -24,36 +24,35 @@ NB: You will need to edit the `pom.rb` properties to match your 'processing.core
 **Typical linux version**
 ```yaml
 # YAML configuration file for jruby_art
-# K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
+# K9_HOME: "/home/ruby2.3.0 ... /jruby_art" #windows users may need to set this
 PROCESSING_ROOT: /home/tux/processing-3.1.1
 sketchbook_path: /home/tux/sketchbook3
-# JRUBY: 'false'
+# JRUBY: false
 ```
 
 **Typical macosx version**
 ```yaml
 # YAML configuration file for jruby_art
-# K9_HOME: "/home/ruby2.2.0 ... /jruby_art" #windows users may need to set this
+# K9_HOME: "/home/ruby2.3.0 ... /jruby_art" #windows users may need to set this
 PROCESSING_ROOT: /Applications/Processing.app/Contents/Java
 sketchbook_path: # (as set by user in processing ide or see preferences.txt)
-MAX_WATCH: 30
+MAX_WATCH: 32
+template: emacs
 ```
 **warning:** if you used homebrew to install processing prefix `/Application` with your home directory, we need path to jars, symbolic links to executable wont do...
 ## Steps 
 
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.1.2.gem
- k9 setup install # Downloads and install jruby-complete-9.1.2.0
+ gem install --local jruby_art-1.2.1.gem
+ k9 --install # Downloads and install jruby-complete-9.1.2.0
 ```
 ## Create sketches from built in templates
 ```bash
-k9 create fred 200, 200               # basic sketch fred.rb
-k9 create fred 200, 200, p2d          # basic P2D sketch fred.rb
-k9 create fred 200, 200 --wrap        # class wrapped FX2D sketch fred.rb
-k9 create fred 200, 200, p2d --wrap   # class wrapped P2D sketch fred.rb
+k9 --create fred 200, 200               # basic sketch fred.rb
+k9 --create fred 200, 200, p2d          # basic P2D sketch fred.rb
 ```
-
+Is the default set `template: class` or `template: emacs` to us alternative templates
 ## Simple Sketch
 ```ruby
 # :sketch_title belongs in setup it is a convenience method of jruby_art
@@ -74,20 +73,20 @@ def settings
 end
 ```
 ## Run Sketch
-`k9 run sketch.rb`
+`k9 -r sketch.rb`
 or
-`k9 --nojruby run sketch.rb`
+`k9 --run sketch.rb`
 
 be prepared to KILL the 'rare' java process (that doesn't exit cleanly all the time), watch seems now to work 
 
 ## Watch sketches
 ```bash
-k9 watch sketch.rb # don't try and change render mode, or use the FX2D render mode
+k9 --watch sketch.rb # don't try and change render mode, or use the FX2D render mode
 ```
 
 ## Example sketches
 
-[Worked Examples](https://github.com/jruby_art/samples4jruby_art3) more to follow, feel free to add your own, especially ruby-2.2+ syntax now we can. These can now be downloaded using `k9 setup unpack_samples` please move existing rp_samples.
+[Worked Examples](https://github.com/ruby-processing/JRubyArt-examples) more to follow, feel free to add your own, especially ruby-2.2+ syntax now we can. These are installed using `k9 --install` please move existing rp_samples.
 
 ## Conversion Tool
 
@@ -99,4 +98,4 @@ The javadocs for rpextra can be generated as follows:-
 ```bash
 mvn javadoc:javadoc # see target site
 ```
-But here is link to [already created javadocs](http://ruby-processing.github.io/JRubyArt/) note links to jruby and processing api...
+
