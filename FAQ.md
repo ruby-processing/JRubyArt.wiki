@@ -35,14 +35,16 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 **How do I ensure that ruby-complete is used to run a sketch**
 
-Use the `k9 --nojruby run` command (or set config `JRUBY: 'false'`) 
+Set config `JRUBY: false`) 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
-* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches jruby-complete is required. However since jruby_art-1.1.0 use of the `data_path` wrapper to access shaders / images it is not usually necessary to use jruby-complete.
+* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. Since jruby_art-1.1.0 use of the `data_path` wrapper to access shaders / images it is not usually necessary to use jruby-complete for shader sketches etc.
 
 **How do increase the memory limit?**
 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
 `-Xms756m -Xmx756m` (if using jruby this gets converted to `-J-Xms756m -J-Xmx756m` under the hood, note since jdk7 the limits may already be higher, and limits should not set lower than the default).
+
+You can also set `java_args: -Xms756m -Xmx756m` in `config.yml` but local "java_args.txt" overrides if present.
 
