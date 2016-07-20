@@ -1,7 +1,7 @@
 
  Clone this repository
 
-Install maven (ruby-2.1+ is assumed to be installed)
+Install maven (ruby-2.1+ or better is assumed to be installed)
 
 `maven-3.3.3+`
 
@@ -11,7 +11,7 @@ Install maven (ruby-2.1+ is assumed to be installed)
 
 `rake`
 
-Regular Minitests tests should run and pass, but the sketch tests will fail without the optional configuration, which will be needed runtime:-
+Regular Minitests tests (ideally need an installed jruby) but should run and pass, but the sketch tests will fail without the optional configuration, which will be needed runtime:-
 
 ### Optional Configuration ( _but required for installation_ )
 
