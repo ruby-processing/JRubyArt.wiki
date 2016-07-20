@@ -21,9 +21,6 @@ gem install jruby_art
 ```
 Install JRuby-Complete
 ```
-k9 setup install # installs jruby-complete attempts configuration
+k9 --install # installs jruby-complete and samples to ~/rp_samples, also config.yml to ~/.jruby_art/config.yml
 ```
-Install samples
-```
-k9 setup unpack_samples
-```
+NB: you will probably need to edit your `sketchbook:` and `PROCESSING_ROOT:`, quotes are important to cope with dodgy windows paths...
