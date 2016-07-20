@@ -1,5 +1,5 @@
 Some kind windows expert will edit this
-Since jruby_art-1.1.2, the `k9 setup install` creates a default configuration that may need editing (NB: if you want to test this tool you will need to delete / move any existing `config.yml`). For some reason yaml doesn't like drive letters (but then they may not be necessary).
+Since jruby_art-1.2.1, the `k9 --install` creates a default configuration that may need editing (NB: if you want to test this tool you will need to delete / move any existing `config.yml`). For some reason yaml doesn't like drive letters (but then they may not be necessary).
 
 You need to install java8 and processing-3.1.1 and have some form of ruby installed, and ideally wget:-
 Important you need to have a configuration file "~/.jruby_art/config.yml" that looks something like the following where USER is changed to real user name, and we assume you've installed processing-3.1.1 under PROGRAMS, Java (it is a good ide not to have spaces in folder names, but if you do make sure to use quotes).
