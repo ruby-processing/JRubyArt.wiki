@@ -15,6 +15,6 @@ k9 create my_sketch 200 200
 ```
 But with `template: class` or `template: emacs` in `~/.jruby_art/config.yml`
 ```bash
-# basic class wrapped P3D sketch 
+# basic class or emacs wrapped sketch see above
 k9 create my_sketch 200 200 p3d
 ```
