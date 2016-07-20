@@ -11,22 +11,17 @@ As above except `pacman -S jruby` to do system install of latest jruby (you will
 ### All
 ```bash
 gem install jruby_art
-k9 setup install           # installs jruby-complete
-k9 setup unpack_samples    # unpack samples to rp_samples in HOME directory
+k9 --install           # installs jruby-complete and unpack samples to rp_samples in HOME directory
 ```
 
 ### Configuration
-The `k9 setup install` creates a default configuration that may need editing (NB: if you want to test this tool you will need to delete / move any existing `config.yml`).
+The `k9 --install` creates a default configuration that may need editing (NB: if you want to test this tool you will need to delete / move any existing `config.yml`).
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
 
 ```bash
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /home/tux/ruby-processing-3.1.1' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
-echo "JRUBY: 'false'" >> ~/.jruby_art/config.yml
+echo "JRUBY: false" >> ~/.jruby_art/config.yml
 ```
-
-Or you could try running our vanilla processing [configuration sketch][sketch] from processing ide.
-
-[sketch]:https://github.com/ruby-processing/Example-Sketches/blob/master/samples/JRubyArt/JRubyArt.pde
  
