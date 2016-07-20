@@ -7,23 +7,20 @@ For some reason Mac user are big fans of RVM, and use that to install jruby (but
 
 2. gem install jruby_art
 
-3. k9 setup install ( _uses wget to download jruby-complete_ )
+3. k9 --install ( _uses wget to download jruby-complete_ )
 
-4. k9 setup unpack_samples ( _download and unpack examples_ )
+Also unpacks samples ( _and attempts to create_ `~/.jruby_art/config.yml` if it does not exist sees below)
 
 ### Configuration
-From jruby-art-1.1.2 you can use `k9 setup install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
+From jruby-art-1.2 you can use `k9 --install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
 
 ```bash
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
-echo "JRUBY: 'false'" >> ~/.jruby_art/config.yml
+echo "JRUBY: false" >> ~/.jruby_art/config.yml
 ```
- 
-Or you could try running our vanilla processing [configuration sketch][sketch] from processing ide.
 
-[sketch]:https://github.com/ruby-processing/Example-Sketches/blob/master/samples/JRubyArt/JRubyArt.pde
  
 
