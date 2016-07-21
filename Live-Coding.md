@@ -8,7 +8,7 @@ If you use constants in your sketch, use ` ||= ` to define them, and avoid warni
 
 ## Impress your friends with live coding using k9 live
 
-JRubyArt is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `k9 live`. Once your sketch is running, the full powers of Ruby meta-programming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
+JRubyArt is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `k9 --live`. Once your sketch is running, the full powers of Ruby meta-programming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
 ```bash
 >> k9 live contributed/jwishy.rb
 [1] pry(#<Sketch>)> def bluish
@@ -54,9 +54,9 @@ and save buffer, the sketch refreshes with your changes, and you are returned to
 
 ### Live Coding Using Vim and Pry
 
-When editing a sketch in ruby use the following command to enter live mode
+When editing a sketch in vim use the following command to enter live mode (but it may not be good idea)
 ```bash
-:!k9 live %
+:!k9 --live %
 ```
 This opens up the pry shell as with emacs in pry shell enter following pry shell
 
