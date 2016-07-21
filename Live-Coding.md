@@ -40,7 +40,7 @@ M-x server-start
 ```
 Then start the live coding on your sketch (I find a class wrapped sketch works best) 
 ```bash
-k9 live Fred.rb # in a console
+k9 --live Fred.rb # in a console
 ```
 Once the pry session starts up in the console you can then edit the draw method say:-
 ```
