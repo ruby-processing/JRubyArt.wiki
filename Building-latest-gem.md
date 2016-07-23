@@ -1,7 +1,7 @@
 
  Clone this repository
 
-Install maven (ruby-2.1+ or better is assumed to be installed)
+Install maven (ruby-2.3+ or better is assumed to be installed)
 
 `maven-3.3.3+`
 
