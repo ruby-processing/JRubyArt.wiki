@@ -20,7 +20,9 @@ You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATC
 
 ```bash
 mkdir ~/.jruby_art
-echo 'PROCESSING_ROOT: /home/tux/ruby-processing-3.1.1' >> ~/.jruby_art/config.yml
+echo 'PROCESSING_ROOT: /home/tux/ruby-processing-3.1.2' >> ~/.jruby_art/config.yml
+echo 'sketchbook_path: /home/tux/sketchbook3' >> ~/.jruby_art/config.yml
+echo 'template: bare' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 echo "JRUBY: false" >> ~/.jruby_art/config.yml
 ```
