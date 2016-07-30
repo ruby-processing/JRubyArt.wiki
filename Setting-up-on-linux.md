@@ -24,6 +24,6 @@ echo 'PROCESSING_ROOT: /home/tux/ruby-processing-3.1.2' >> ~/.jruby_art/config.y
 echo 'sketchbook_path: /home/tux/sketchbook3' >> ~/.jruby_art/config.yml
 echo 'template: bare' >> ~/.jruby_art/config.yml
 echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
-echo "JRUBY: false" >> ~/.jruby_art/config.yml
+echo 'JRUBY: false' >> ~/.jruby_art/config.yml
 ```
  
