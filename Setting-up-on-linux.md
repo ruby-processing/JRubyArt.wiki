@@ -17,7 +17,7 @@ k9 --install           # installs jruby-complete and unpack samples to rp_sample
 ### Configuration
 The `k9 --install` creates a default configuration that may need editing (NB: if you want to test this tool you will need to delete / move any existing `config.yml`).
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 20 unless set here
-
+If you prefer custom config or hair shirts create the config file before doing --install:-
 ```bash
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /home/tux/ruby-processing-3.1.2' >> ~/.jruby_art/config.yml
