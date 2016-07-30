@@ -14,12 +14,14 @@ Also unpacks samples ( _and attempts to create_ `~/.jruby_art/config.yml` if it 
 ### Configuration
 From jruby-art-1.2 you can use `k9 --install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 32 unless set here
-
+If you prefer hair shirts you can create a custom config before install:-
 ```bash
 mkdir ~/.jruby_art
 echo 'PROCESSING_ROOT: /Applications/Processing.app/Contents/Java' >> ~/.jruby_art/config.yml
-echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 echo "JRUBY: false" >> ~/.jruby_art/config.yml
+echo "sketchbook_path: /Users/your_name/Documents/Processing" >> ~/.jruby_art/config.yml
+echo 'template: bare' >> ~/.jruby_art/config.yml
+echo 'MAX_WATCH: 30' >> ~/.jruby_art/config.yml
 ```
 
  
