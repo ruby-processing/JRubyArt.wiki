@@ -17,7 +17,7 @@ Regular Minitests tests (ideally need an installed jruby) but should run and pas
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.2.1 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.2.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
+You should install processing-3.2.1 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.5.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
@@ -47,7 +47,7 @@ template: emacs
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-1.2.2.gem
- k9 --install # Downloads and install jruby-complete-9.1.2.0
+ k9 --install # Downloads and install jruby-complete-9.1.5.0
 ```
 ## Create sketches from built in templates
 ```bash
