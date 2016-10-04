@@ -35,7 +35,7 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 **How do I ensure that ruby-complete is used to run a sketch**
 
-Set config `JRUBY: false`) 
+Set config `JRUBY: false` 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
