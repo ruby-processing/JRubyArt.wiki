@@ -1,9 +1,9 @@
 You will need at least jdk8+.
-For some reason Mac user are big fans of RVM, and use that to install jruby (but you might find it difficult to install jruby-9.1.2.0 release with rvm, personally I think rvm sucks, and is best avoided rbenv is probably better but you might not really need either crutch).
+For some reason MacOS users are big fans of RVM, and use that to install jruby (but you might find it difficult to install jruby-9.1.2.0 release with rvm, personally I think rvm sucks, and is best avoided rbenv is probably better but you might not really need either crutch).
 
 ### Regular install from rubygems.org
 
-1. install processing-3.1.1
+1. install processing-3.2.1
 
 2. gem install jruby_art
 
@@ -12,7 +12,7 @@ For some reason Mac user are big fans of RVM, and use that to install jruby (but
 Also unpacks samples ( _and attempts to create_ `~/.jruby_art/config.yml` if it does not exist sees below)
 
 ### Configuration
-From jruby-art-1.2 you can use `k9 --install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
+From jruby-art-1.2.5 you can use `k9 --install` to create a default configuration (will not over-write an existing configuration, so to test delete/mv existing config.yml). 
 You only need to set JRUBY to false if you haven't got jruby installed, MAX_WATCH defaults to 32 unless set here
 If you prefer hair shirts you can create a custom config before install:-
 ```bash
