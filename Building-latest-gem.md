@@ -47,7 +47,7 @@ template: emacs
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
  gem install --local jruby_art-1.2.6.gem
- k9 --install # Downloads and install jruby-complete-9.1.6.0
+ k9 --install # Downloads and install jruby-complete-9.1.7.0
 ```
 ## Create sketches from built in templates
 ```bash
