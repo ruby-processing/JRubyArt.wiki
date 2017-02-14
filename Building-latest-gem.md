@@ -7,7 +7,7 @@ Install maven (ruby-2.3+ or better is assumed to be installed)
 
 `maven-3.3.9`
 
-`jdk1.8.0_111+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
+`jdk1.8.0_121+` can be openjdk with OpenJFX _a separate download works on ArchLinux_
 
 `cd JRubyArt`
 
