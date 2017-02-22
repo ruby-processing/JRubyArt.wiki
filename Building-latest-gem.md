@@ -17,7 +17,7 @@ Regular Minitests tests (ideally need an installed jruby) but should run and pas
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.3 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.7.0+, but in case you don't add `JRUBY: 'false'` to config.yml. 
+You should install processing-3.3 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.8.0 (when available), but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
@@ -41,13 +41,13 @@ sketchbook_path: # (as set by user in processing ide or see preferences.txt)
 MAX_WATCH: 32
 template: emacs
 ```
-**warning:** if you used homebrew to install processing prefix `/Application` with your home directory, we need path to jars, symbolic links to executable wont do...
+**warning:** if you used homebrew to install processing prefix `/Application` with your home directory, we need path to jars, symbolic links to executable won't do...
 ## Steps 
 
 ```bash
  rake      # compiles and builds rpextras (from source) depends on config, before building gem
- gem install --local jruby_art-1.2.9.gem
- k9 --install # Downloads and install jruby-complete-9.1.7.0
+ gem install --local jruby_art-1.3.0.gem
+ k9 --install # Downloads and install jruby-complete-9.1.8.0
 ```
 ## Create sketches from built in templates
 ```bash
@@ -88,7 +88,7 @@ k9 --watch sketch.rb # don't try and change render mode, or use the FX2D render 
 
 ## Example sketches
 
-[Worked Examples](https://github.com/ruby-processing/JRubyArt-examples) more to follow, feel free to add your own, especially ruby-2.2+ syntax now we can. These are installed using `k9 --install` please move existing rp_samples.
+[Worked Examples](https://github.com/ruby-processing/JRubyArt-examples) more to follow, feel free to add your own, especially ruby-2.3+ syntax now we can. These are installed using `k9 --install` please move existing rp_samples.
 
 ## Conversion Tool
 
