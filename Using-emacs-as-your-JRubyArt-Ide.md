@@ -54,7 +54,8 @@ A reminder of the commands to install the packages :
 
 1. Launch emacs, open k9_samples/contributed/jwishy.rb 
 2. Add this at the beginning of the file : 
-``` ruby 
+
+```ruby 
 require 'jruby_art'
 require 'jruby_art/app'
 
@@ -78,19 +79,19 @@ The sketch is ready.
 3. Go to the jwishy.rb buffer and do  [C-c][C-l] i.e. (control + c, control + l). 
 4. Have fun with the sketch ! You can change @x_wiggle or @y_wiggle and hit [C-c][C-l] to update in real time. 
 5. If you have PRY, you can also interact easily with the sketch values... 
-``` ruby
+
+```ruby
 cd $app   # go in the sketch
 @x_wiggle # get the wiggle value
 @x_wiggle = 400  # set the value
 @y_wiggle = 300
 ```
 
-
 ## Use with PRY 
 
 Edit the file ~/.irbrc and put this in it: 
 
-``` ruby
+```ruby
 require 'rubygems'
 require 'pry'
 Pry.start
@@ -98,7 +99,7 @@ exit
 ```
 
 Edit files with emacs with Pry, put this in ~/.pryrc  
-``` ruby 
+```bash 
 Pry.editor = "emacs" 
 ```
 
