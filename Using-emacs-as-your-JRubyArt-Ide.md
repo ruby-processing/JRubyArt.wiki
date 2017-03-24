@@ -9,7 +9,7 @@ Emacs looks like an old editor, but is has loads of very good features. And as i
 
 3. Add this to your .emacs 
 
-``` lisp 
+```lisp 
 (setq auto-mode-alist (cons '("\\.pde$" . java-mode) auto-mode-alist))
 (setq auto-mode-alist (cons '("\\.pde\\w?" . java-mode) auto-mode-alist))
 (setq auto-mode-alist (cons '("\\.vert\\w?" . c-mode) auto-mode-alist))
@@ -42,12 +42,13 @@ Emacs looks like an old editor, but is has loads of very good features. And as i
 ## If you use RVM, uncomment this. 
 ##(require 'rvm)
 ##(rvm-use-default) ;; use rvm's default ruby for the current Emacs session
+
 ```
 
 A reminder of the commands to install the packages :
 
 * package-refresh-contents 
-* package install  all of this one by one: inf-ruby, rvm 
+* package install  all of this one by one: inf-ruby, rvm
 
 ## Try it !
 
