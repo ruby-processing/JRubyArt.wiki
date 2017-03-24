@@ -1,12 +1,13 @@
 # Emacs is cool #
 
-Emacs looks like an old editor, but is has loads of very good features. And as it is based on an interpreted language (ELisp) it is quite good for interpreted languages. 
-
+Emacs looks like an old editor, but is has loads of very good features. And as it is based on an interpreted language (ELisp) it is quite good for interpreted languages.
+ 
 ###Install emacs###
 
 1. Install emacs24. 
 2. Install the emacs packages [inf-ruby](https://github.com/nonsequitur/inf-ruby) and [rvm](https://github.com/senny/rvm.el)
-2. Add this to your .emacs 
+
+3. Add this to your .emacs 
 
 ``` lisp 
 (setq auto-mode-alist (cons '("\\.pde$" . java-mode) auto-mode-alist))
