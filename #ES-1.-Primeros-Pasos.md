@@ -9,6 +9,8 @@ ver la [instalación de jruby][]
 ### Instalar la gema JRubyArt
 `gem install jruby_art`
 
+`k9 --install` 
+
 [instalación de processing]:https://www.processing.org/tutorials/gettingstarted/
 [instalación de jdk8]:https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html
 [instalación de jruby]:http://jruby.org/getting-started
