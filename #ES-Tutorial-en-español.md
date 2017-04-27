@@ -1,0 +1,1 @@
+Esta wiki en español quiere acercar a los hispanoparlantes a la creación con Jruby Art.
