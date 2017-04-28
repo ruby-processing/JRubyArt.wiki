@@ -48,3 +48,4 @@ Create a 'data' folder if you haven't got one already in that folder create a fi
 
 You can also set `java_args: -Xms756m -Xmx756m` in `config.yml` but local "java_args.txt" overrides if present.
 
+[signature-specific aliases]:https://github.com/jruby/jruby/wiki/ImprovingJavaIntegrationPerformance
