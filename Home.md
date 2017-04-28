@@ -8,10 +8,16 @@ Welcome to the JRubyArt wiki!
 * [Using-jEdit-as-your-JRubyArt-Ide][]
 * [Using-netbeans-as-your-JRubyArt-Ide][]
 * [[Using-emacs-as-your-JRubyArt-Ide]]
-* [[Setting-up-on-linux]]
-* [[Windows setup]]
-* [[MacOS setup]]
+* [Setting-up-on-linux][linux]
+* [Windows setup][windows]
+* [MacOS setup][MacOS]
+* [Espanol][espanol]
 * [[FAQ]]
 
 [Using-jEdit-as-your-JRubyArt-Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Using-jEdit-as-your-JrubyArt-Id
 [Using-netbeans-as-your-JRubyArt-Ide]:https://github.com/ruby-processing/JRubyArt/wiki/Netbeans-as-a-jruby_art-ide
+
+[windows]:http://ruby-processing.github.io/JRubyArt/windows_start/
+[MacOS]:http://ruby-processing.github.io/JRubyArt/mac_start/
+[linux]:http://ruby-processing.github.io/JRubyArt/linux_started/
+[espanol]
