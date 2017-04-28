@@ -5,7 +5,7 @@ Welcome to the JRubyArt wiki!
 <img src = "https://processing.org/img/processing3-logo.png" />
 </td></tr></table>
 
-* [Using-jEdit-as-your-JRubyArt-Ide][]
+* [Using-atom-as-your-JRubyArt-Ide][atom]
 * [Using-netbeans-as-your-JRubyArt-Ide][]
 * [[Using-emacs-as-your-JRubyArt-Ide]]
 * [Setting-up-on-linux][linux]
@@ -21,3 +21,4 @@ Welcome to the JRubyArt wiki!
 [MacOS]:http://ruby-processing.github.io/JRubyArt/mac_start/
 [linux]:http://ruby-processing.github.io/JRubyArt/linux_started/
 [espanol]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES--0.-Tutorial-en-espa%C3%B1ol
+[atom]:http://ruby-processing.github.io/JRubyArt/editors/atom/
