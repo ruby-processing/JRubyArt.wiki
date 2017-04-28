@@ -39,7 +39,7 @@ Set config `JRUBY: false`, you need to this if you have not installed jruby loca
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
-There are some security differences, that affected ruby-processing, but do not affect JRubyArt thanks to use of `data_path` to provide absolut path to the data folder.
+There are some security differences, that affected ruby-processing, but do not affect JRubyArt thanks to use of `data_path` to provide absolute path to the data folder.
 
 **How do increase the memory limit?**
 
