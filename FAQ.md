@@ -8,7 +8,7 @@ Use `sketch_title` method (in `setup` or `draw`) _uses `surface.set_title` under
 
 **The jruby-complete jar is not included in the jruby_art gem**
 
-The tool for downloading and installing jruby-complete works well, but it is not even needed for many sketches, the size of jruby-complete would make the gem too big to be distributed by rubygems.
+Unlike ruby-processing no sketch absolutely requires jruby-complete, providing that you have an installed jruby. The size of jruby-complete would make the gem too big to be distributed by rubygems, and k9 --install is all you need do install jruby-complete and the examples.
 
 **Why do I keep getting these warning messages when I run jruby_art sketches?**
 
@@ -35,11 +35,11 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 **How do I ensure that ruby-complete is used to run a sketch**
 
-Set config `JRUBY: false` 
+Set config `JRUBY: false`, you need to this if you have not installed jruby locally.
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
-* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. Since jruby_art-1.1.0 use of the `data_path` wrapper to access shaders / images it is not usually necessary to use jruby-complete for shader sketches etc.
+There are some security differences, that affected ruby-processing, but do not affect JRubyArt thanks to use of `data_path` to provide absolut path to the data folder.
 
 **How do increase the memory limit?**
 
