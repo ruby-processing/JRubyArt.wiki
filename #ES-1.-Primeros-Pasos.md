@@ -17,6 +17,11 @@ Para terminar se instalan los ejemplos y se configura k9
 
 `k9 --install` 
 
+--------------
+[<= Anterior][] | [Siguiente =>][]
+
 [instalación de processing]:https://www.processing.org/tutorials/gettingstarted/
 [instalación de jdk8]:https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html
 [instalación de jruby]:http://jruby.org/getting-started
+[<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES--0.-Tutorial-en-espa%C3%B1ol
+[Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-2.-Configuraci%C3%B3n
