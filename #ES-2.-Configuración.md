@@ -1,4 +1,4 @@
-Para poder empezar a crear sketch se debe configurar el archivo ".config.yml" este archivo se encuentra en la carpeta home en la carpeta oculta ".jruby_art" es decir que se va a encontrar en:
+Para poder empezar a crear sketch se debe configurar el archivo ".config.yml" este archivo en linux se encuentra en la carpeta home en la carpeta oculta ".jruby_art" es decir que se va a encontrar en:
 ```bash
 home/USUARIO/.jruby_art/.config.yml
 ```
