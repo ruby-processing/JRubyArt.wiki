@@ -50,3 +50,7 @@ def draw
 
 end
 ```
+------------
+[<= Anterior][]
+
+[<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-1.-Primeros-Pasos
