@@ -9,6 +9,12 @@ ver la [instalación de jruby][]
 ### Instalar la gema JRubyArt
 `gem install jruby_art`
 
+Si esta usando Jruby de forma independiente de ruby y sin rvm la gema se instala:
+
+`jruby -S gem install jruby_art`
+
+Para terminar se instalan los ejemplos y se configura k9
+
 `k9 --install` 
 
 [instalación de processing]:https://www.processing.org/tutorials/gettingstarted/
