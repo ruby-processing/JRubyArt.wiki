@@ -18,3 +18,8 @@ Las opciones que ofrece este comando son:
 * **`k9 --watch sketcj.rb` o `k9 -w sketcj.rb`:** Ejecuta el sketch pero a diferencia de la opción --run cada vez que se guarda una modificación el sketch se recarga automaticamente sin necesidad de ejecutarlo otra vez.
 
 * **`k9 --live sketcj.rb` o `k9 -l sketcj.rb`:** Ejecuta el sketch en vivo, esta es la opción usada para hacer livecoding ya que después de cada modificación integra el cambio sin recargar la ventana.
+
+------------------
+[<= Anterior][]
+
+[<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-2.-Configuraci%C3%B3n
