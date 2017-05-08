@@ -8,7 +8,7 @@ En el archivo .config.yml debe ir algo así:
 PROCESSING_ROOT: "/home/tux/processing-3.3.2" # El nombre "tux" debe cambiarse por su nombre de usuario
 sketchbook_path: "/home/tux/sketchbook"
 MAX_WATCH: 30 
-JRUBY: true
+JRUBY: true # Si este valos es falso usará ruby en vez de jruby 
 template: bare # Existen dos plantillas diferentes en la creación del sketch bare y class 
 ```
 ### Plantillas o template
