@@ -1,7 +1,7 @@
 
  Clone this repository
 
-Create a [local maven artefact][maven] for processing core 3.3.3 (this is why travis is failing)
+Create a [local maven artefact][maven] for processing core 3.3.3 (it is not available at maven central, and this is why travis build is failing)
 
 Install maven (ruby-2.3+ or better is assumed to be installed)
 
