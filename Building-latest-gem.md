@@ -1,7 +1,7 @@
 
  Clone this repository
 
-Create a local maven artefact for processing core 3.3.3 (this is why travis is failing)
+Create a [local maven artefact][maven] for processing core 3.3.3 (this is why travis is failing)
 
 Install maven (ruby-2.3+ or better is assumed to be installed)
 
@@ -101,3 +101,4 @@ The javadocs for rpextra can be generated as follows:-
 mvn javadoc:javadoc # see target site
 ```
 
+[maven]:https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
