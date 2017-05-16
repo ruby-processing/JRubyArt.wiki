@@ -1,7 +1,7 @@
 
  Clone this repository
 
-Create a local maven artefact for processing core 3.3 (this is why travis is failing)
+Create a local maven artefact for processing core 3.3.3 (this is why travis is failing)
 
 Install maven (ruby-2.3+ or better is assumed to be installed)
 
@@ -17,7 +17,7 @@ Regular Minitests tests (ideally need an installed jruby) but should run and pas
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.3 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.8.0 (when available), but in case you don't add `JRUBY: 'false'` to config.yml. 
+You should install processing-3.3.3 and the video library independently (maven central only has 3.0.2) furthermore the sketch tests will not run without them and a valid `config.yml`. You probably also want to install want to install jruby-9.1.8.0 (when available), but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You will need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
@@ -27,7 +27,7 @@ NB: You will need to edit the `pom.rb` properties to match your 'processing.core
 ```yaml
 # YAML configuration file for jruby_art
 # K9_HOME: "/home/ruby2.3.0 ... /jruby_art" #windows users may need to set this
-PROCESSING_ROOT: /home/tux/processing-3.3
+PROCESSING_ROOT: /home/tux/processing-3.3.3
 sketchbook_path: /home/tux/sketchbook3
 # JRUBY: false
 ```
