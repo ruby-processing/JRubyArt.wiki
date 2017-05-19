@@ -4,6 +4,8 @@ Esta wiki en español quiere acercar a los hispanoparlantes a la creación con J
 
 **2. [Configuración inicial](https://github.com/ruby-processing/JRubyArt/wiki/%23ES-2.-Configuraci%C3%B3n)**
 
+**3. [K9](https://github.com/ruby-processing/JRubyArt/wiki/%23ES-3.-K9)**
+
 -------------
 [Siguiente =>][]
 
