@@ -1,11 +1,11 @@
 Para poder trabajar con Jruby art debes tener instalado previamente:
 
 ### Instalar processing-3.0
-ver la [instalación de processing][]
+Ver la [instalación de processing][]
 ### Instalar jdk8
-ver la instalación de [jdk8][] o [OpenJdk][]
+Ver la instalación de [jdk8][] o [OpenJdk][]
 ### Instalar jruby-9.0.3.0 o superior
-ver la [instalación de jruby][]
+Ver la [instalación de jruby][]
 ### Instalar la gema JRubyArt
 `gem install jruby_art`
 
