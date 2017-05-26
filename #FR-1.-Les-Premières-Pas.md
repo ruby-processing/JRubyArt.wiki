@@ -26,4 +26,4 @@ Pour finir, installez les exemples et la configuration k9
 [l'instalation de jruby]:http://jruby.org/getting-started
 [rvm]:https://rvm.io/
 [<= Précédent]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.Tutoriel-en-fran%C3%A7ais
-[Suivant =>]:
+[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-2.-La-Configuration
