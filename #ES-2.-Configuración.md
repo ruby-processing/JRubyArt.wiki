@@ -16,7 +16,7 @@ template: bare # Existen dos plantillas diferentes en la creación del sketch "b
 Es importante distinguir los dos tipos de plantillas que puede crear k9 los cuales son:
 
 #### 1. Plantilla class
-Es el sketch envuelto en una clase, este modelo se aconseja para cuando se quiere usar el modo en vivo o Livecoding y su extructura es:
+Es el sketch envuelto en una clase, este modelo se aconseja para cuando se quiere usar el modo en vivo o Live coding y su extructura es:
 
 ```ruby
 class Misketch < Processing::App
@@ -25,7 +25,7 @@ class Misketch < Processing::App
   end
 
   def setup
-    sketch_title 'Misketch'
+    sketch_title 'Mi sketch'
   end
 
   def draw
@@ -33,10 +33,11 @@ class Misketch < Processing::App
   end
 end
 ```
-**Nota:** Se aconseja no usar nombres propios de ruby como Array, String para crear el sketch ya que generaria problemas de ejecucion del código
+**Nota:** Se aconseja no usar nombres propios de ruby como Array, String para crear el sketch ya que generaría problemas de ejecución del código
 
 #### 2. Plantilla bare
 Es el sketch desnudo no se encuentra envuelto en ninguna clase, por tal motivo es un poco más incomodo al intentar usarlo en livecoding y su estructura es así:
+
 ```ruby
 def settings
   size 200, 200
