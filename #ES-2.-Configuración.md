@@ -1,4 +1,4 @@
-Para poder empezar a crear sketch se debe configurar el archivo ".config.yml" este archivo en linux se encuentra en la carpeta home en la carpeta oculta ".jruby_art" es decir que se va a encontrar en:
+Para poder empezar a crear un sketch se debe configurar el archivo ".config.yml" este archivo en linux se encuentra en la carpeta home, dentro de la carpeta oculta ".jruby_art" es decir que se va a encontrar en:
 ```bash
 home/USUARIO/.jruby_art/.config.yml
 ```
@@ -9,7 +9,7 @@ PROCESSING_ROOT: "/home/tux/processing-3.3.2" # El nombre "tux" debe cambiarse p
 sketchbook_path: "/home/tux/sketchbook"
 MAX_WATCH: 30 
 JRUBY: true # Si este valor es falso usará ruby en vez de jruby 
-template: bare # Existen dos plantillas diferentes en la creación del sketch bare y class 
+template: bare # Existen dos plantillas diferentes en la creación del sketch "bare" y "class" 
 ```
 ### Plantillas o template
 
