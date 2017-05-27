@@ -1,12 +1,12 @@
-k9 será el comando que usemos para utilizar y correr los sketch en jruby_art, esta herramienta cuenta con ejemplos de código y unos comandos básicos, los ejeplos se encuentran y ejecutan así:
+k9 será el comando que usemos para utilizar y correr los sketch en jruby_art, esta herramienta cuenta con ejemplos de código y unos comandos básicos, los ejemplos se encuentran y ejecutan así:
 
 ```bash
-cd ~/k9_samples/contributed # para los ejemplos
-rake # corre automaticamente el ejemplo incluido en la carpeta contributed
-k9 --run jwishy.rb # Corre el sketch JWishy , usando jruby que se encuentre instalado
+cd ~/k9_samples/contributed # Para entrar en la carpeta de los ejemplos.
+rake # corre automaticamente toso los ejemplos incluidos en la carpeta contributed.
+k9 --run jwishy.rb # Corre el sketch JWishy.
 cd ~/k9_samples/processing_app/topics/shaders
-rake # Corre automaticamente los sketch de la carpeta shaders
-k9 --run monjori.rb # Corre el sketch Monjori con jruby-complete
+rake # Corre automaticamente los sketchs de la carpeta shaders
+k9 --run monjori.rb # Corre el sketch Monjori 
 ```
 
 Las opciones que ofrece este comando son:
