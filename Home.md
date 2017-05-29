@@ -12,6 +12,7 @@ Welcome to the JRubyArt wiki!
 * [Windows setup][windows]
 * [MacOS setup][MacOS]
 * [Español][espanol]
+* [Francais][francais]
 * [[FAQ]]
 
 [jedit]:https://github.com/ruby-processing/JRubyArt/wiki/Using-jEdit-as-your-JrubyArt-Id
@@ -20,3 +21,4 @@ Welcome to the JRubyArt wiki!
 [linux]:http://ruby-processing.github.io/JRubyArt/linux_started/
 [espanol]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES--0.-Tutorial-en-espa%C3%B1ol
 [atom]:http://ruby-processing.github.io/JRubyArt/editors/atom/
+[francais]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
