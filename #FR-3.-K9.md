@@ -12,3 +12,9 @@ k9 --run monjori.rb # Pour courir le sketch monjori.rb.
 Les option que k9 offre cette commande sont:
 
 * **`k9 --create sketcj.rb` ou `k9 -c sketcj.rb`:** il fait la creation d'un sketch avec le nom qu'on a spécifié, en plus on peut ajouter la taille de la fenêtre, en ajoutant le nomnbre de pixels...  
+
+------------
+[<= Précédant][] | [Suivant =>][]
+
+[<= Précédant]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-2.-La-Configuration
+[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki
