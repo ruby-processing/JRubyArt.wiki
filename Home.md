@@ -12,7 +12,7 @@ Welcome to the JRubyArt wiki!
 * [Windows setup][windows]
 * [MacOS setup][MacOS]
 * [Español][espanol]
-* [Francais][francais]
+* [Français][francais]
 * [[FAQ]]
 
 [jedit]:https://github.com/ruby-processing/JRubyArt/wiki/Using-jEdit-as-your-JrubyArt-Id
