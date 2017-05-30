@@ -11,7 +11,13 @@ k9 --run monjori.rb # Pour courir le sketch monjori.rb.
 
 Les option que k9 offre cette commande sont:
 
-* **`k9 --create sketcj.rb` ou `k9 -c sketcj.rb`:** il fait la creation d'un sketch avec le nom qu'on a spécifié, en plus on peut ajouter la taille de la fenêtre, en ajoutant le nomnbre de pixels...  
+* **`k9 --create sketcj.rb` ou `k9 -c sketcj.rb`:** Elle fait la creation d'un sketch avec le nom qu'on spécifie, en plus, on peut ajouter la taille de la fenêtre, en ajoutant le nomnbre de pixels concernant à la langeur et à l'hauteur à droite du nom du sketch créé.
+
+* **`k9 --run sketcj.rb` o `k9 -r sketcj.rb`:** Elle exécute le sketch.
+
+* **`k9 --watch sketcj.rb` o `k9 -w sketcj.rb`:** Elle exécute le sketch, mais a différence de l'option --run, chaque fois que l'utilisateur sousgarde les modifications, cette commande recharge automatiquement la fenêtre, il n'y a pas besoin de l'exécuter une nouvelle fois.
+
+* **`k9 --live sketcj.rb` o `k9 -l sketcj.rb`:** Elle exécute le sketch en vivant, c'est la commande qu'on utilise pur le mode Live Coding, parce que les modifcations seront intégrés sans besoins de recharger la fenêtre.
 
 ------------
 [<= Précédant][] | [Suivant =>][]
