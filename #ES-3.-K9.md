@@ -15,7 +15,7 @@ Las opciones que ofrece este comando son:
 
 * **`k9 --run sketcj.rb` o `k9 -r sketcj.rb`:** Ejecuta el sketch.
 
-* **`k9 --watch sketcj.rb` o `k9 -w sketcj.rb`:** Ejecuta el sketch pero a diferencia de la opción --run cada vez que se guarda una modificación el sketch se recarga automaticamente sin necesidad de ejecutarlo otra vez.
+* **`k9 --watch sketcj.rb` o `k9 -w sketcj.rb`:** Ejecuta el sketch, pero a diferencia de la opción --run, cada vez que se guarda una modificación el sketch se recarga automaticamente sin necesidad de ejecutarlo otra vez.
 
 * **`k9 --live sketcj.rb` o `k9 -l sketcj.rb`:** Ejecuta el sketch en vivo, esta es la opción usada para hacer live coding ya que después de cada modificación integra el cambio sin recargar la ventana.
 
