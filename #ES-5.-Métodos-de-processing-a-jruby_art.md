@@ -11,5 +11,7 @@ Jruby_art es una implementación de processing en ruby por tal motivo usa los mi
 [^1]:Es un estilo de escritura que se aplica a frases o palabras compuestas. El nombre se debe a que las mayúsculas a lo largo de una palabra en CamelCase se asemejan a las jorobas de un camello.
 
 -----------------------
+[<= Anterior] | [Siguiente =>]
+
 [<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-4.-Primer-sketch
 [Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki
