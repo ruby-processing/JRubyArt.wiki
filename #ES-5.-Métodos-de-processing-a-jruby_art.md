@@ -3,7 +3,7 @@ Jruby_art es una implementación de processing en ruby por tal motivo usa los mi
 **Ejemplo:**
 
   * noCursor() = no_cursor
-  * stroleWeight() = stroke_weight
+  * strokeWeight() = stroke_weight
   * mouseX = mouse_x
 
 [Métodos processing](https://processing.org/reference/)
