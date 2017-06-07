@@ -15,21 +15,21 @@ En el siguiente código encontrara un sketch que usa estas transformaciones.
 ```ruby
 # frozen_string_literal: false
 
-class Ejemplo2 < Processing::App
+class Ejemplo2 < Processing::App # Nombre de clases que empiezan por mayúsculas.
   def settings
-    size 500, 500
+    size 500, 500 
     smooth 4
   end
 
   def setup
     sketch_title 'Ejemplo2'
-    no_cursor
+    no_cursor # EN processing es noCursor() y al transformase para jruby_art queda no_cursor
   end
 
-  def draw
+  def draw  # Nombre de funciones con minúsculas
     background 99
     fill color('#80d8ff')
-    stroke 50, 100, 220
+    stroke 50, 100, 220 # Nombre de métodos que se escriben enteramente en minúsculas.
     stroke_weight 20
     ellipse mouse_x, mouse_y, 100, 100
   end
