@@ -8,6 +8,36 @@ Jruby_art es una implementación de processing en ruby por tal motivo usa los mi
 
 [Métodos processing](https://processing.org/reference/)
 
+El uso de las mayúsculas en ruby esta reservado para las clases y módulos, las cuales se intentan escribir siempre con letra capital, y para las constantes, las cuales se escriben enteramente en mayúsculas.  
+
+En el siguiente código encontrara un sketch que usa estas transformaciones.
+
+```ruby
+# frozen_string_literal: false
+
+class Ejemplo2 < Processing::App
+  def settings
+    size 500, 500
+    smooth 4
+  end
+
+  def setup
+    sketch_title 'Ejemplo2'
+    no_cursor
+  end
+
+  def draw
+    background 99
+    fill color('#80d8ff')
+    stroke 50, 100, 220
+    stroke_weight 20
+    ellipse mouse_x, mouse_y, 100, 100
+  end
+end
+
+```
+[Código](https://github.com/MoiRouhs/ejerciciosruby/blob/master/jruby_art/ejemplo2.rb)
+
 [^1]:Es un estilo de escritura que se aplica a frases o palabras compuestas. El nombre se debe a que las mayúsculas a lo largo de una palabra en CamelCase se asemejan a las jorobas de un camello.
 
 -----------------------
