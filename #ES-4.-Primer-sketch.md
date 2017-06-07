@@ -29,4 +29,4 @@ end
 [<= Anterior] | [Siguiente =>]
 
 [<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-3.-K9
-[Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki
+[Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-5.-M%C3%A9todos-de-processing-a-jruby_art
