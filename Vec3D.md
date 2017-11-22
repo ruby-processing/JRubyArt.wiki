@@ -154,4 +154,4 @@ In many of the JRubyArt examples, you will see Vec3D used to describe a position
 
 def initialize(x = 0, y = 0, z = 0)
 
-[`trefoil.rb`]:https://github.com/ruby-processing/samples4ruby-processing3/blob/master/processing_app/demos/graphics/trefoil.rb
+[`trefoil.rb`]:https://github.com/ruby-processing/JRubyArt-examples/blob/master/processing_app/demos/graphics/trefoil.rb
