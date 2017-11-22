@@ -1,4 +1,6 @@
 Welcome to the JRubyArt wiki!
+English readers should prefer https://ruby-processing.github.io/JRubyArt/ to this wiki, which is poorly maintained and incomplete...
+
 <table><tr><td>
 <img src = "https://lh6.googleusercontent.com/pqbFnb5eiQTP48xsl4donjW109D2RKc-Z-exJ_1t6_A=w214-h212-p-no" />
 </td><td>
