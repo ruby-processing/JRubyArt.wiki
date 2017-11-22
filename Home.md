@@ -1,4 +1,5 @@
 Welcome to the JRubyArt wiki!
+
 English readers should prefer https://ruby-processing.github.io/JRubyArt/ to this wiki, which is poorly maintained and incomplete...
 
 <table><tr><td>
