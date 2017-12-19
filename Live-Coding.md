@@ -1,6 +1,6 @@
 ## Automatically Reload your Sketch with k9 watch
 
-`k9 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `k9 watch` is the best way to quickly prototype a sketch. To guard against running watch mode in a top level directory, we limit the number of files to watch to 20.  To change the number you want to watch, edit ~/.jruby_art/config.yml to include `MAX_WATCH: 100` say.
+`k9 --watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `k9 --watch` is the best way to quickly prototype a sketch. To guard against running watch mode in a top level directory, we limit the number of files to watch to 20.  To change the number you want to watch, edit ~/.jruby_art/config.yml to include `MAX_WATCH: 100` say.
 
 __TIP__
 
