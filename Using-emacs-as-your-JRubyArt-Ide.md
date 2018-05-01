@@ -67,7 +67,7 @@ class MyApp < Processing::App
 Add this at the end of the file : 
 ``` ruby 
 end
-MyApp.new unless defined? $app
+MyApp.new unless (Processing.app != nil)
 ```
 
 The sketch is ready. 
