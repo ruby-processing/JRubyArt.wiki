@@ -20,7 +20,8 @@ Las opciones que ofrece este comando son:
 * **`k9 --live sketcj.rb` o `k9 -l sketcj.rb`:** Ejecuta el sketch en vivo, esta es la opción usada para hacer live coding ya que después de cada modificación integra el cambio sin recargar la ventana.
 
 ------------------
-[<= Anterior] | [Siguiente =>]
+[<= Anterior] | [Inicio][] | [Siguiente =>]
 
 [<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-2.-Configuraci%C3%B3n
 [Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-4.-Primer-sketch
+[Inicio]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES--0.-Tutorial-en-espa%C3%B1ol
