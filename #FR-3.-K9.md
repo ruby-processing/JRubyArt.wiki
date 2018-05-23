@@ -20,7 +20,8 @@ Les option que k9 offre cette commande sont:
 * **`k9 --live sketcj.rb` o `k9 -l sketcj.rb`:** Elle exécute le sketch en vivant, c'est la commande qu'on utilise pur le mode Live Coding, parce que les modifcations seront intégrés sans besoins de recharger la fenêtre.
 
 ------------
-[<= Précédant][] | [Suivant =>][]
+[<= Précédant][] | [Accueil][] | [Suivant =>][]
 
 [<= Précédant]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-2.-La-Configuration
 [Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki
+[Accueil]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
