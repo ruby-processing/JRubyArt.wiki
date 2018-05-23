@@ -26,7 +26,8 @@ end
 [Código.](https://github.com/MoiRouhs/ejerciciosruby/blob/master/jruby_art/ejemplo1.rb)
 
 ------------------
-[<= Anterior] | [Siguiente =>]
+[<= Anterior] | [Inicio][] | [Siguiente =>]
 
 [<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-3.-K9
 [Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-5.-M%C3%A9todos-de-processing-a-jruby_art
+[Inicio]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES--0.-Tutorial-en-espa%C3%B1ol
