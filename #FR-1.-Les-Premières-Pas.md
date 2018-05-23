@@ -18,7 +18,7 @@ Pour finir, installez les exemples et la configuration k9
 `k9 --install` 
 
 --------------
-[<= Précédent][] | [Suivant =>][]
+[<= Précédent][] | [Accueil ][] | [Suivant =>][]
 
 [l'instalation de processing]:https://www.processing.org/tutorials/gettingstarted/
 [jdk8]:https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html
@@ -27,3 +27,4 @@ Pour finir, installez les exemples et la configuration k9
 [rvm]:https://rvm.io/
 [<= Précédent]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.Tutoriel-en-fran%C3%A7ais
 [Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-2.-La-Configuration
+[Accueil]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
