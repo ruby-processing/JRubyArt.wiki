@@ -23,5 +23,5 @@ Les option que k9 offre cette commande sont:
 [<= Précédant][] | [Accueil][] | [Suivant =>][]
 
 [<= Précédant]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-2.-La-Configuration
-[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki
+[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-4.-Le-premi%C3%A8re-sketch
 [Accueil]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
