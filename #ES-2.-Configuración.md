@@ -52,7 +52,8 @@ def draw
 end
 ```
 ------------
-[<= Anterior][] | [Siguiente =>][]
+[<= Anterior][] | [Inicio][] | [Siguiente =>][]
 
 [<= Anterior]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-1.-Primeros-Pasos
 [Siguiente =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES-3.-K9
+[Inicio]:https://github.com/ruby-processing/JRubyArt/wiki/%23ES--0.-Tutorial-en-espa%C3%B1ol
