@@ -6,6 +6,10 @@ Esta wiki en español quiere acercar a los hispanoparlantes a la creación con J
 
 **3. [K9](https://github.com/ruby-processing/JRubyArt/wiki/%23ES-3.-K9)**
 
+**4. [Primer sketch](https://github.com/ruby-processing/JRubyArt/wiki/%23ES-4.-Primer-sketch)**
+
+**5. [Métodos de processing a jruby_art](https://github.com/ruby-processing/JRubyArt/wiki/%23ES-5.-M%C3%A9todos-de-processing-a-jruby_art)**
+
 -------------
 [Siguiente =>][]
 
