@@ -54,7 +54,8 @@ end
 ```
 
 ------------
-[<= Précédant][] | [Suivant =>][]
+[<= Précédant][] | [Accueil][] | [Suivant =>][]
 
 [<= Précédant]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-1.-Les-Premi%C3%A8res-Pas
 [Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-3.-K9
+[Accueil]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
