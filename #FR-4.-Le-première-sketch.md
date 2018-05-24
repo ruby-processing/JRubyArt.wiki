@@ -29,5 +29,5 @@ end
 [<= Précédant][] | [Accueil][] | [Suivant =>][]
 
 [<= Précédant]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-3.-K9
-[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki
+[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-5.-Transposer-les-m%C3%A9thodes-de-Processing-%C3%A0-jruby_art
 [Accueil]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
