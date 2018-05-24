@@ -40,3 +40,10 @@ end
 
 ```
 [Code](https://github.com/MoiRouhs/ejerciciosruby/blob/master/jruby_art/ejemplo2.rb)
+
+-----------------------------
+[<= Précédant][] | [Accueil][] | [Suivant =>][]
+
+[<= Précédant]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-4.-Le-premi%C3%A8re-sketch
+[Suivant =>]:https://github.com/ruby-processing/JRubyArt/wiki
+[Accueil]:https://github.com/ruby-processing/JRubyArt/wiki/%23FR-0.-Tutoriel-en-fran%C3%A7ais
