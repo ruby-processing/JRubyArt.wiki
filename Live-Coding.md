@@ -65,11 +65,12 @@ edit -p MySketch#draw
 ```
 this opens up a new vim on the draw method, on `:wq` exit of vim the sketch is saved to temp and reloads. Possibly because you started off in vim, you can return and re-edit the draw method, which retains your last changes...   
 
-[see video here]:https://www.youtube.com/watch?time_continue=1&v=eBP8u7ncuN4
+[see video here][video]
 
 Thanks Carlos Rocha
 
 [customised emacs setup]:https://github.com/ruby-processing/JRubyArt/wiki/Using-emacs-as-your-JRubyArt-Ide
 [pry]:https://github.com/pry/pry/
 [pry wiki]:https://github.com/pry/pry/wiki
+[video]:https://www.youtube.com/watch?time_continue=1&v=eBP8u7ncuN4
 
