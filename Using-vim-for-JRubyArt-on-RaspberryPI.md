@@ -29,7 +29,7 @@ Run your sketch from vim
 ```
 How did that work?
 
-well `k9 -r my_sketch.rb` is normally what you might enter to run a sketch, but vim allows you to enter a command that works on the current file using `%`. Then like vanilla processing your `static code` gets wrapped in class and run. The default size of a `static sketch` in JRubyArt is 600 * 600 pixels (this can be chaged in `config.yml`
+well `k9 -r my_sketch.rb` is normally what you might enter to run a sketch, but vim allows you to enter a command that works on the current file using `%`. Then like vanilla processing your `static code` gets wrapped in class and run. The default size of a `static sketch` in JRubyArt is 600 * 600 pixels (this can be changed in `~/.jruby_art/config.yml`
 
 
 On closing sketch you are returned to vim
