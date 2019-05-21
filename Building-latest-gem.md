@@ -5,7 +5,7 @@ Install maven (ruby-2.3+ or better is assumed to be installed)
 
 `maven-3.3.9`
 
-`jdk11.0_31+` can be preferably openjdk 
+`jdk11.0_3+` can be preferably openjdk 
 
 `cd JRubyArt`
 
