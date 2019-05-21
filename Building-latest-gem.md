@@ -23,7 +23,7 @@ NB: You may need to edit the `pom.rb` properties to match your 'processing.core'
 
 **Typical linux version**
 
-# YAML configuration file for jruby_art
+#### YAML configuration file for jruby_art
 ```yaml
 ---
 processing_ide: true
