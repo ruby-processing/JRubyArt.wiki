@@ -1,7 +1,7 @@
 
  Clone this repository
 
-If you need to modify the outer `Rakefile` to use maven wrapper `./mvnw` or `./mvnw.cmd` instead of `mvn` if you haven't got maven installed. You will to install java (`jdk11.0_3+` be preferably openjdk). 
+If you need to, modify the outer `Rakefile` to use maven wrapper `./mvnw` or `./mvnw.cmd` instead of `mvn` if you haven't got maven installed. You will to install java (`jdk11.0_3+` be preferably openjdk). 
 
 `cd JRubyArt`
 
