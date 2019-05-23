@@ -1,11 +1,7 @@
 
  Clone this repository
 
-Install maven (ruby-2.3+ or better is assumed to be installed)
-
-`maven-3.3.9`
-
-`jdk11.0_3+` can be preferably openjdk 
+If you need to modify the outer `Rakefile` to use maven wrapper `./mvnw` or `./mvnw.cmd` instead of `mvn` if you haven't got maven installed. You will to install java (`jdk11.0_3+` be preferably openjdk). 
 
 `cd JRubyArt`
 
