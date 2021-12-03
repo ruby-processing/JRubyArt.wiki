@@ -11,7 +11,7 @@ Regular Minitests tests (ideally need an installed jruby) but should run and pas
 
 ### Optional Configuration ( _but required for installation_ )
 
-You should install processing-3.3.7 and the video library independently (maven central only has 3.0.2) You probably also want to install want to install jruby-9.2.7.0), but in case you don't add `JRUBY: 'false'` to config.yml. 
+You also want to install want to install jruby-9.3.2.0), but in case you don't add `JRUBY: 'false'` to config.yml. 
 
 NB: You may need to edit the `pom.rb` properties to match your 'processing.core' and 'processing.sketchbook' paths on your system.
 
